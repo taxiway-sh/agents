@@ -1,11 +1,11 @@
 {
   "id": "ci-watch",
-  "date": "2026-11-28T07:05:54Z",
+  "date": "2026-11-29T04:06:07Z",
   "result": "ok",
-  "summary": "e2e and install green; model catalog red for the 33rd night on the ChatGPT ContentModeSwitch change, still without an issue.",
+  "summary": "e2e and install green; model catalog red for the 34th night on the ChatGPT ContentModeSwitch change, still without an issue.",
   "waiting": [
     {
-      "link": "https://github.com/taxiway-sh/taxiway/actions/runs/46109727316",
+      "link": "https://github.com/taxiway-sh/taxiway/actions/runs/46222416229",
       "action": "ci-watch-20261027-1 (create-issue): open an issue linking #255: the GPT-5.5 guidance pin breaks on a changed ContentModeSwitch tag."
     },
     {
