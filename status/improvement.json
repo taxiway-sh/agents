@@ -1,12 +1,12 @@
 {
   "id": "improvement",
-  "date": "2026-11-23T03:46:45Z",
+  "date": "2026-11-30T03:46:26Z",
   "result": "ok",
-  "summary": "Week 2026-11-16..23: fourth week with no PRs merged and no maintainer answers; new proposal to move the ci-watch and model-catalog schedules after the nightlies, which GitHub now starts 3 to 6 hours late; five proposals still wait.",
+  "summary": "Week 2026-11-23..30: fifth week with no PRs merged and no maintainer answers; nightlies started as late as 07:03 UTC, after the model-catalog run every night, which strengthens improvement-20261123-1; six proposals wait.",
   "waiting": [
     {
-      "link": "https://github.com/taxiway-sh/taxiway/actions/runs/44669740610",
-      "action": "improvement-20261123-1 (create-issue, then change-agent-system draft PRs): move ci-watch and model-catalog later; nightlies end as late as 05:27 UTC."
+      "link": "https://github.com/taxiway-sh/taxiway/actions/runs/45340713348",
+      "action": "improvement-20261123-1 (create-issue, then change-agent-system draft PRs): move ci-watch and model-catalog later; nightlies started as late as 07:03 UTC."
     },
     {
       "link": "https://github.com/taxiway-sh/taxiway/actions/runs/42942611277",
@@ -14,7 +14,7 @@
     },
     {
       "link": "https://github.com/taxiway-sh/agents/commit/0095b1d",
-      "action": "improvement-20261102-1 (create-issue, then change-agent-system draft PR): run the contributions agent twice per weekday instead of four times; 82 of its 87 runs since 2026-10-21 found no new activity."
+      "action": "improvement-20261102-1 (create-issue, then change-agent-system draft PR): run contributions twice per weekday, not four times; 102 of 107 runs since 2026-10-21 found nothing new."
     },
     {
       "link": "https://github.com/taxiway-sh/taxiway/pull/297",
