@@ -1,20 +1,20 @@
 {
   "id": "watchdog",
-  "date": "2026-11-29T04:46:40Z",
+  "date": "2026-11-30T04:46:38Z",
   "result": "ok",
-  "summary": "All seven cloud agents on time; all three nightlies ran in the past 24h, e2e and install green. Model catalog updater red 34 runs, issue unapproved; 17 proposals wait.",
+  "summary": "All seven cloud agents on time; all three nightlies ran in the past 24h, e2e and install green. Model catalog updater red 35 runs, issue unapproved; 17 proposals wait.",
   "waiting": [
     {
-      "link": "https://github.com/taxiway-sh/taxiway/actions/runs/46222416229",
-      "action": "model-catalog-20261027-1 (create-issue): GPT-5.5 guidance match includes a page layout tag; the updater failed its last 34 runs."
+      "link": "https://github.com/taxiway-sh/taxiway/actions/runs/46353448234",
+      "action": "model-catalog-20261027-1 (create-issue): GPT-5.5 guidance match includes a page layout tag; the updater failed its last 35 runs."
     },
     {
-      "link": "https://github.com/taxiway-sh/taxiway/actions/runs/46222416229",
+      "link": "https://github.com/taxiway-sh/taxiway/actions/runs/46353448234",
       "action": "ci-watch-20261027-1 (create-issue): same failure, issue linking #255; answer together with model-catalog-20261027-1."
     },
     {
-      "link": "https://github.com/taxiway-sh/taxiway/actions/runs/44669740610",
-      "action": "improvement-20261123-1 (create-issue, then draft PRs): move ci-watch and model-catalog later; nightlies end as late as 05:27 UTC."
+      "link": "https://github.com/taxiway-sh/taxiway/actions/runs/45340713348",
+      "action": "improvement-20261123-1 (create-issue, then draft PRs): move ci-watch and model-catalog later; nightlies started as late as 07:03 UTC."
     },
     {
       "link": "https://github.com/taxiway-sh/taxiway/actions/runs/42942611277",
@@ -58,7 +58,7 @@
     },
     {
       "link": "https://github.com/taxiway-sh/agents/commit/0095b1d",
-      "action": "improvement-20261102-1 (create-issue, then draft PR): run the contributions agent twice per weekday; 82 of its 87 runs found nothing new."
+      "action": "improvement-20261102-1 (create-issue, then draft PR): run the contributions agent twice per weekday; 102 of its 107 runs found nothing new."
     },
     {
       "link": "https://github.com/taxiway-sh/taxiway/pull/297",
