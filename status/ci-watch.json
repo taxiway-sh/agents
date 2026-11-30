@@ -1,8 +1,8 @@
 {
   "id": "ci-watch",
-  "date": "2026-11-29T07:05:23Z",
-  "result": "ok",
-  "summary": "Catch-up: nothing pending from the 04:05 full check. e2e and install green; model catalog red for the 34th night on the ChatGPT ContentModeSwitch change, still without an issue.",
+  "date": "2026-11-30T04:06:03Z",
+  "result": "partial",
+  "summary": "e2e green; install still running and tonight's model catalog run not started at 04:05, both left to the 07:05 run. Model catalog was red 34 nights through 11-29, still without an issue.",
   "waiting": [
     {
       "link": "https://github.com/taxiway-sh/taxiway/actions/runs/46222416229",
@@ -15,6 +15,13 @@
     {
       "link": "https://github.com/taxiway-sh/taxiway/issues/99",
       "action": "ci-watch-20261127-1 (comment-issue): add the 14 Lima/Colima boot stalls of 10-24 to 11-24 and the macOS/lima lost runners of 11-03, 11-10, 11-18, 11-24, 11-27 to #99; supersedes -20261125-1."
+    }
+  ],
+  "frictions": [
+    {
+      "kind": "check-not-run",
+      "summary": "At 04:05 install 11-30 was still running and the model catalog schedule had not fired; both checks deferred to the 07:05 run.",
+      "link": "https://github.com/taxiway-sh/taxiway/actions/runs/46348970525"
     }
   ],
   "promptVersion": "b84fc74ceb53afbd14cb67bcaec7e22a37892757"
