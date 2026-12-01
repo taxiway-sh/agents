@@ -1,8 +1,8 @@
 {
   "id": "triage",
-  "date": "2026-11-30T04:20:00Z",
+  "date": "2026-12-01T04:20:00Z",
   "result": "ok",
-  "summary": "No backlog change since 2026-10-26 (twenty-fifth quiet run); triage-20261026-1 and -2 still await the maintainer; fix PRs #303-#312 idle since 2026-10-24.",
+  "summary": "No backlog change since 2026-10-26 (twenty-sixth quiet run); triage-20261026-1 and -2 still await the maintainer; fix PRs #303-#312 idle since 2026-10-24.",
   "waiting": [
     {
       "link": "https://github.com/taxiway-sh/taxiway/issues/315",
@@ -15,5 +15,10 @@
   ],
   "promptVersion": "b84fc74ceb53afbd14cb67bcaec7e22a37892757",
   "approvals": [],
-  "frictions": []
+  "frictions": [
+    {
+      "kind": "ambiguous-rule",
+      "summary": "taxiway-triage Inputs prefers the GitHub MCP tools, now retired in cloud sessions; this run used its gh api REST fallback, which works."
+    }
+  ]
 }
