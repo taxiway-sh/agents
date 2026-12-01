@@ -1,8 +1,8 @@
 {
   "id": "watchdog",
-  "date": "2026-11-30T04:46:38Z",
+  "date": "2026-12-01T04:47:41Z",
   "result": "ok",
-  "summary": "All seven cloud agents on time; all three nightlies ran in the past 24h, e2e and install green. Model catalog updater red 35 runs, issue unapproved; 17 proposals wait.",
+  "summary": "All seven cloud agents on time. None of the three nightlies has started a scheduled run in the past 24h (GitHub delay, last starts 11-30). Model catalog red 35 runs, issue unapproved; 17 proposals wait.",
   "waiting": [
     {
       "link": "https://github.com/taxiway-sh/taxiway/actions/runs/46353448234",
@@ -11,6 +11,10 @@
     {
       "link": "https://github.com/taxiway-sh/taxiway/actions/runs/46353448234",
       "action": "ci-watch-20261027-1 (create-issue): same failure, issue linking #255; answer together with model-catalog-20261027-1."
+    },
+    {
+      "link": "https://github.com/taxiway-sh/taxiway/actions",
+      "action": "Nightlies not started: e2e, install and model-catalog-update (22:17-23:37 UTC) had no scheduled run start in the 24h to 12-01 04:46; last starts 11-30 03:29-04:28."
     },
     {
       "link": "https://github.com/taxiway-sh/taxiway/actions/runs/45340713348",
