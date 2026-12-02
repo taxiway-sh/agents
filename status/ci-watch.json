@@ -1,11 +1,11 @@
 {
   "id": "ci-watch",
-  "date": "2026-12-01T07:05:57Z",
+  "date": "2026-12-02T04:06:11Z",
   "result": "partial",
-  "summary": "At 07:05 GitHub had still not started any of the 12-01 scheduled runs (workflows active, no run in the repo today). Model catalog was red 35 nights through 11-30, still without an issue.",
+  "summary": "12-01 runs started ~11:00: e2e green, install red on a macOS/lima boot stall (#99), model catalog red for the 36th night, still without an issue. Tonight's runs not started at 04:05.",
   "waiting": [
     {
-      "link": "https://github.com/taxiway-sh/taxiway/actions/runs/46353448234",
+      "link": "https://github.com/taxiway-sh/taxiway/actions/runs/46643035141",
       "action": "ci-watch-20261027-1 (create-issue): open an issue linking #255: the GPT-5.5 guidance pin breaks on a changed ContentModeSwitch tag."
     },
     {
@@ -14,13 +14,13 @@
     },
     {
       "link": "https://github.com/taxiway-sh/taxiway/issues/99",
-      "action": "ci-watch-20261127-1 (comment-issue): add the 14 Lima/Colima boot stalls of 10-24 to 11-24 and the macOS/lima lost runners of 11-03, 11-10, 11-18, 11-24, 11-27 to #99; supersedes -20261125-1."
+      "action": "ci-watch-20261202-1 (comment-issue): add the 15 Lima/Colima boot stalls of 10-24 to 12-01 and the macOS/lima lost runners of 11-03, 11-10, 11-18, 11-24, 11-27 to #99; supersedes -20261127-1."
     }
   ],
   "frictions": [
     {
       "kind": "check-not-run",
-      "summary": "No 12-01 scheduled run of e2e, install or model catalog existed at 04:05 or 07:05; if they start later today, no ci-watch run checks them before tomorrow's.",
+      "summary": "At 04:05 no scheduled run existed yet for 12-02; all three checks deferred to the 07:05 run. The 12-01 runs started around 11:00 UTC, after both checks that day.",
       "link": "https://github.com/taxiway-sh/taxiway/actions"
     }
   ],
