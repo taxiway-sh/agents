@@ -1,8 +1,8 @@
 {
   "id": "ci-watch",
-  "date": "2026-12-03T04:06:09Z",
+  "date": "2026-12-03T07:05:47Z",
   "result": "partial",
-  "summary": "12-02 runs started ~17:30: e2e and install green, model catalog red for the 37th night, still without an issue. Tonight's runs not started at 04:05.",
+  "summary": "At 07:05 none of the 12-03 scheduled runs had started (12-02 ran ~17:30). Model catalog red 37 nights through 12-02, still without an issue.",
   "waiting": [
     {
       "link": "https://github.com/taxiway-sh/taxiway/actions/runs/46940238900",
@@ -20,7 +20,7 @@
   "frictions": [
     {
       "kind": "check-not-run",
-      "summary": "Third day the scheduled workflows started after both ci-watch runs (12-01 ~11:00, 12-02 ~17:30 UTC); each night is only checked the next morning.",
+      "summary": "Third day the scheduled workflows have not started by 07:05 UTC; ci-watch's 04:05 and 07:05 runs now precede them, so each night is only checked the next morning.",
       "link": "https://github.com/taxiway-sh/taxiway/actions"
     }
   ],
