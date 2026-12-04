@@ -1,20 +1,20 @@
 {
   "id": "watchdog",
-  "date": "2026-12-03T04:46:33Z",
+  "date": "2026-12-04T04:46:06Z",
   "result": "ok",
-  "summary": "All seven cloud agents on time; the 12-02 nightlies started about 19h late (17:28-18:27 UTC); e2e and install green. Model catalog red 37 runs, issue unapproved; 17 proposals wait.",
+  "summary": "All seven cloud agents on time; the latest nightlies started about 23h late (12-03 21:34-22:16 UTC); e2e green, install red on a Lima boot stall (#99). Model catalog red 38 runs, issue unapproved; 17 proposals wait.",
   "waiting": [
     {
-      "link": "https://github.com/taxiway-sh/taxiway/actions/runs/46940238900",
-      "action": "model-catalog-20261027-1 (create-issue): GPT-5.5 guidance match includes a page layout tag; the updater failed its last 37 runs."
+      "link": "https://github.com/taxiway-sh/taxiway/actions/runs/47215569245",
+      "action": "model-catalog-20261027-1 (create-issue): GPT-5.5 guidance match includes a page layout tag; the updater failed its last 38 runs."
     },
     {
-      "link": "https://github.com/taxiway-sh/taxiway/actions/runs/46940238900",
+      "link": "https://github.com/taxiway-sh/taxiway/actions/runs/47215569245",
       "action": "ci-watch-20261027-1 (create-issue): same failure, issue linking #255; answer together with model-catalog-20261027-1."
     },
     {
       "link": "https://github.com/taxiway-sh/taxiway/actions/runs/45340713348",
-      "action": "improvement-20261123-1 (create-issue, then draft PRs): move ci-watch and model-catalog later; the 12-02 nightlies started at 17:28-18:27 UTC."
+      "action": "improvement-20261123-1 (create-issue, then draft PRs): move ci-watch and model-catalog later; the latest nightlies started about 23h after their cron."
     },
     {
       "link": "https://github.com/taxiway-sh/taxiway/actions/runs/42942611277",
@@ -26,7 +26,7 @@
     },
     {
       "link": "https://github.com/taxiway-sh/taxiway/issues/99",
-      "action": "ci-watch-20261202-1 (comment-issue): add the 15 Lima/Colima boot stalls of 10-24 to 12-01 and the lost macOS runners of 11-03, 11-10, 11-18, 11-24, 11-27 to #99."
+      "action": "ci-watch-20261204-1 (comment-issue): add the 16 Lima/Colima boot stalls of 10-24 to 12-03 and the lost macOS runners of 11-03, 11-10, 11-18, 11-24, 11-27 to #99."
     },
     {
       "link": "https://github.com/taxiway-sh/taxiway/issues/315",
