@@ -1,20 +1,20 @@
 {
   "id": "watchdog",
-  "date": "2026-12-04T04:46:06Z",
+  "date": "2026-12-05T04:46:13Z",
   "result": "ok",
-  "summary": "All seven cloud agents on time; the latest nightlies started about 23h late (12-03 21:34-22:16 UTC); e2e green, install red on a Lima boot stall (#99). Model catalog red 38 runs, issue unapproved; 17 proposals wait.",
+  "summary": "All seven cloud agents on time. Nightlies ran 12-04 ~11:00 and 12-05 03:39-04:40 UTC; e2e and install green both times. Model catalog red 40 runs (latest 12-05 04:40), issue unapproved; 17 proposals wait.",
   "waiting": [
     {
-      "link": "https://github.com/taxiway-sh/taxiway/actions/runs/47215569245",
-      "action": "model-catalog-20261027-1 (create-issue): GPT-5.5 guidance match includes a page layout tag; the updater failed its last 38 runs."
+      "link": "https://github.com/taxiway-sh/taxiway/actions/runs/47479905486",
+      "action": "model-catalog-20261027-1 (create-issue): GPT-5.5 guidance match includes a page layout tag; the updater failed its last 40 runs."
     },
     {
-      "link": "https://github.com/taxiway-sh/taxiway/actions/runs/47215569245",
+      "link": "https://github.com/taxiway-sh/taxiway/actions/runs/47479905486",
       "action": "ci-watch-20261027-1 (create-issue): same failure, issue linking #255; answer together with model-catalog-20261027-1."
     },
     {
       "link": "https://github.com/taxiway-sh/taxiway/actions/runs/45340713348",
-      "action": "improvement-20261123-1 (create-issue, then draft PRs): move ci-watch and model-catalog later; the latest nightlies started about 23h after their cron."
+      "action": "improvement-20261123-1 (create-issue, then draft PRs): move ci-watch and model-catalog later; nightlies started 5-23h after their cron this week."
     },
     {
       "link": "https://github.com/taxiway-sh/taxiway/actions/runs/42942611277",
