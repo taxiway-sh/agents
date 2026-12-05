@@ -1,11 +1,11 @@
 {
   "id": "ci-watch",
-  "date": "2026-12-04T07:05:24Z",
+  "date": "2026-12-05T04:05:28Z",
   "result": "partial",
-  "summary": "At 07:05 none of the 12-04 scheduled runs had started (12-03 ran ~21:30). Model catalog red 38 nights through 12-03, still without an issue; 12-03 install hit the #99 Lima stall.",
+  "summary": "12-04 runs (~11:00): e2e and install green, model catalog red for the 39th night, still without an issue. 12-05 runs back near the usual time: e2e and install running at 04:05, model catalog not started.",
   "waiting": [
     {
-      "link": "https://github.com/taxiway-sh/taxiway/actions/runs/47215569245",
+      "link": "https://github.com/taxiway-sh/taxiway/actions/runs/47327098314",
       "action": "ci-watch-20261027-1 (create-issue): open an issue linking #255: the GPT-5.5 guidance pin breaks on a changed ContentModeSwitch tag."
     },
     {
@@ -20,8 +20,8 @@
   "frictions": [
     {
       "kind": "check-not-run",
-      "summary": "Fourth day the scheduled workflows have not started by 07:05 UTC, and their start keeps drifting later (11:00, 17:30, 21:30 UTC); ci-watch now always checks the previous night.",
-      "link": "https://github.com/taxiway-sh/taxiway/actions"
+      "summary": "At 04:05 e2e and install 12-05 were still running and the model catalog schedule had not fired; checks deferred to the 07:05 run.",
+      "link": "https://github.com/taxiway-sh/taxiway/actions/runs/47475571175"
     }
   ],
   "promptVersion": "b84fc74ceb53afbd14cb67bcaec7e22a37892757"
