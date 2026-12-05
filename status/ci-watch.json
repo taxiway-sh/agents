@@ -1,11 +1,11 @@
 {
   "id": "ci-watch",
-  "date": "2026-12-05T04:05:28Z",
-  "result": "partial",
-  "summary": "12-04 runs (~11:00): e2e and install green, model catalog red for the 39th night, still without an issue. 12-05 runs back near the usual time: e2e and install running at 04:05, model catalog not started.",
+  "date": "2026-12-05T07:05:29Z",
+  "result": "ok",
+  "summary": "e2e and install green; model catalog red for the 40th night on the ChatGPT ContentModeSwitch change, still without an issue. Nightly runs back on their usual schedule.",
   "waiting": [
     {
-      "link": "https://github.com/taxiway-sh/taxiway/actions/runs/47327098314",
+      "link": "https://github.com/taxiway-sh/taxiway/actions/runs/47479905486",
       "action": "ci-watch-20261027-1 (create-issue): open an issue linking #255: the GPT-5.5 guidance pin breaks on a changed ContentModeSwitch tag."
     },
     {
@@ -15,13 +15,6 @@
     {
       "link": "https://github.com/taxiway-sh/taxiway/issues/99",
       "action": "ci-watch-20261204-1 (comment-issue): add the 16 Lima/Colima boot stalls of 10-24 to 12-03 and the macOS/lima lost runners of 11-03, 11-10, 11-18, 11-24, 11-27 to #99; supersedes -20261202-1."
-    }
-  ],
-  "frictions": [
-    {
-      "kind": "check-not-run",
-      "summary": "At 04:05 e2e and install 12-05 were still running and the model catalog schedule had not fired; checks deferred to the 07:05 run.",
-      "link": "https://github.com/taxiway-sh/taxiway/actions/runs/47475571175"
     }
   ],
   "promptVersion": "b84fc74ceb53afbd14cb67bcaec7e22a37892757"
