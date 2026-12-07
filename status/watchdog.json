@@ -1,20 +1,24 @@
 {
   "id": "watchdog",
-  "date": "2026-12-06T04:45:57Z",
+  "date": "2026-12-07T04:46:02Z",
   "result": "ok",
-  "summary": "All seven cloud agents on time. Nightlies ran 12-06 03:16-04:14 UTC (about 5h late); e2e and install green. Model catalog red 41 runs (latest 12-06 04:14), issue unapproved; 17 proposals wait.",
+  "summary": "All seven cloud agents on time. Nightlies ran 12-07 03:32-04:31 UTC: e2e green, install red (ci-watch rechecks at 07:05). Model catalog red 42 runs, issue unapproved; 18 proposals wait, 2 new from improvement.",
   "waiting": [
     {
-      "link": "https://github.com/taxiway-sh/taxiway/actions/runs/47607245214",
-      "action": "model-catalog-20261027-1 (create-issue): GPT-5.5 guidance match includes a page layout tag; the updater failed its last 41 runs."
+      "link": "https://github.com/taxiway-sh/taxiway/actions/runs/47749881231",
+      "action": "model-catalog-20261027-1 (create-issue): GPT-5.5 guidance match includes a page layout tag; the updater failed its last 42 runs."
     },
     {
-      "link": "https://github.com/taxiway-sh/taxiway/actions/runs/47607245214",
+      "link": "https://github.com/taxiway-sh/taxiway/actions/runs/47749881231",
       "action": "ci-watch-20261027-1 (create-issue): same failure, issue linking #255; answer together with model-catalog-20261027-1."
     },
     {
-      "link": "https://github.com/taxiway-sh/taxiway/actions/runs/45340713348",
-      "action": "improvement-20261123-1 (create-issue, then draft PRs): move ci-watch and model-catalog later; nightlies started 5-23h after their cron this week."
+      "link": "https://github.com/taxiway-sh/taxiway/actions/workflows/e2e.yml",
+      "action": "improvement-20261207-1 (create-issue, then draft PR): ci-watch checks each nightly not yet reported, whatever its date; supersedes improvement-20261123-1."
+    },
+    {
+      "link": "https://github.com/taxiway-sh/agents/commit/7e278e0",
+      "action": "improvement-20261207-2 (create-issue): replace the retired GitHub MCP tools with gh api REST in taxiway-triage, taxiway-intake and cloud-environment.md."
     },
     {
       "link": "https://github.com/taxiway-sh/taxiway/actions/runs/42942611277",
@@ -58,7 +62,7 @@
     },
     {
       "link": "https://github.com/taxiway-sh/agents/commit/0095b1d",
-      "action": "improvement-20261102-1 (create-issue, then draft PR): run the contributions agent twice per weekday; 102 of its 107 runs found nothing new."
+      "action": "improvement-20261102-1 (create-issue, then draft PR): run the contributions agent twice per weekday; 122 of its 127 runs found nothing new."
     },
     {
       "link": "https://github.com/taxiway-sh/taxiway/pull/297",
