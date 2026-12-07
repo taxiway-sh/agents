@@ -1,8 +1,8 @@
 {
   "id": "dependency-watch",
-  "date": "2026-11-30T03:41:53Z",
+  "date": "2026-12-07T03:41:13Z",
   "result": "ok",
-  "summary": "No new Gas City release, so gascity#5985 (#178) is still unshipped. LiteLLM 1.111.1 is out (no security fixes listed), covered by #257/#303. Both earlier proposals still await an answer, now five and four weeks old.",
+  "summary": "No new Gas City release, so gascity#5985 (#178) is still unshipped. LiteLLM 1.112.2 is out (no security fixes listed), covered by #257/#303. Both earlier proposals still await an answer, now six and five weeks old.",
   "waiting": [
     {
       "link": "https://github.com/taxiway-sh/taxiway/issues",
