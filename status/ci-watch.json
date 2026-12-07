@@ -1,8 +1,8 @@
 {
   "id": "ci-watch",
-  "date": "2026-12-06T07:05:27Z",
-  "result": "ok",
-  "summary": "e2e and install green; model catalog red for the 41st night on the ChatGPT ContentModeSwitch change, still without an issue.",
+  "date": "2026-12-07T04:06:14Z",
+  "result": "partial",
+  "summary": "e2e green; install still running and tonight's model catalog run not started at 04:06 UTC, both rechecked at 07:05. Model catalog red 41 nights through 12-06 on the ChatGPT ContentModeSwitch change.",
   "waiting": [
     {
       "link": "https://github.com/taxiway-sh/taxiway/actions/runs/47607245214",
