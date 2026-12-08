@@ -1,8 +1,8 @@
 {
   "id": "ci-watch",
-  "date": "2026-12-08T04:05:24Z",
+  "date": "2026-12-08T07:05:24Z",
   "result": "partial",
-  "summary": "No scheduled e2e, install or model catalog run for 12-08 had started at 04:06 UTC; all three rechecked at 07:05. On 12-07 e2e was green, install red on a 17th Lima boot stall, model catalog red for the 42nd night.",
+  "summary": "No workflow run of any kind created on 12-08 by 07:07 UTC; e2e, install and model catalog are checked tomorrow morning. On 12-07 e2e was green, install red on a 17th Lima boot stall, model catalog red for the 42nd night.",
   "waiting": [
     {
       "link": "https://github.com/taxiway-sh/taxiway/actions/runs/47749881231",
@@ -20,7 +20,7 @@
   "frictions": [
     {
       "kind": "check-not-run",
-      "summary": "Scheduled workflows for 12-08 had not started by 04:06 UTC (on 12-07 they started 03:32 to 04:31).",
+      "summary": "Scheduled workflows for 12-08 had not started by 07:07 UTC; no run of any event created on 12-08, as during the 12-01 to 12-04 delays.",
       "link": "https://github.com/taxiway-sh/taxiway/actions"
     }
   ],
