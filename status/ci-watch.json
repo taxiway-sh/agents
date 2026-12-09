@@ -1,8 +1,8 @@
 {
   "id": "ci-watch",
-  "date": "2026-12-09T04:05:23Z",
+  "date": "2026-12-09T07:05:17Z",
   "result": "partial",
-  "summary": "12-08 runs started late (07:44-08:30): e2e and install green, model catalog red for the 43rd night on the ChatGPT ContentModeSwitch change. No 12-09 run started at 04:06 UTC; rechecked at 07:05.",
+  "summary": "12-09 runs started late again: e2e running since 06:47 UTC, install and model catalog not started at 07:06; checked tomorrow morning. 12-08: e2e and install green, model catalog red for the 43rd night.",
   "waiting": [
     {
       "link": "https://github.com/taxiway-sh/taxiway/actions/runs/48020271935",
@@ -20,8 +20,8 @@
   "frictions": [
     {
       "kind": "check-not-run",
-      "summary": "Scheduled workflows for 12-09 had not started by 04:06 UTC; the 12-08 ones started only at 07:44-08:30 UTC.",
-      "link": "https://github.com/taxiway-sh/taxiway/actions"
+      "summary": "Scheduled workflows for 12-09 started late (e2e at 06:47 UTC); install and model catalog not started by 07:06, third late night after 12-08.",
+      "link": "https://github.com/taxiway-sh/taxiway/actions/runs/48246569173"
     }
   ],
   "promptVersion": "b84fc74ceb53afbd14cb67bcaec7e22a37892757"
