@@ -1,20 +1,16 @@
 {
   "id": "watchdog",
-  "date": "2026-12-08T04:46:18Z",
+  "date": "2026-12-09T04:46:10Z",
   "result": "ok",
-  "summary": "All seven cloud agents on time. None of the three nightlies has started a scheduled run in the past 24h (last starts 12-07 03:32-04:31). Install red 12-07 on a Lima stall; model catalog red 42 runs; 18 proposals wait.",
+  "summary": "All seven cloud agents on time. The 12-07 nightlies started 12-08 07:44-08:30 UTC (about 9h late); e2e and install green. Model catalog red 43 runs, issue unapproved; 18 proposals wait.",
   "waiting": [
     {
-      "link": "https://github.com/taxiway-sh/taxiway/actions/runs/47749881231",
-      "action": "model-catalog-20261027-1 (create-issue): GPT-5.5 guidance match includes a page layout tag; the updater failed its last 42 runs."
+      "link": "https://github.com/taxiway-sh/taxiway/actions/runs/48020271935",
+      "action": "model-catalog-20261027-1 (create-issue): GPT-5.5 guidance match includes a page layout tag; the updater failed its last 43 runs."
     },
     {
-      "link": "https://github.com/taxiway-sh/taxiway/actions/runs/47749881231",
+      "link": "https://github.com/taxiway-sh/taxiway/actions/runs/48020271935",
       "action": "ci-watch-20261027-1 (create-issue): same failure, issue linking #255; answer together with model-catalog-20261027-1."
-    },
-    {
-      "link": "https://github.com/taxiway-sh/taxiway/actions",
-      "action": "Nightlies not started: e2e, install and model-catalog-update (22:17-23:37 UTC) had no scheduled run start in the 24h to 12-08 04:45; last starts 12-07 03:32-04:31."
     },
     {
       "link": "https://github.com/taxiway-sh/taxiway/actions/workflows/e2e.yml",
