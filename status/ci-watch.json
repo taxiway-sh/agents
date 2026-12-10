@@ -1,8 +1,8 @@
 {
   "id": "ci-watch",
-  "date": "2026-12-10T04:05:54Z",
+  "date": "2026-12-10T07:05:15Z",
   "result": "partial",
-  "summary": "12-09 all red: e2e claude-code bootstrap hung 18 min (first seen), install macOS/lima verify timed out after a slow Lima boot, model catalog red for the 44th night. No 12-10 run started at 04:12 UTC.",
+  "summary": "No 12-10 scheduled run started at 07:05 UTC; checked tomorrow morning. 12-09 all red: e2e claude-code bootstrap hung 18 min (first seen), install macOS/lima verify timeout after a slow Lima boot, model catalog 44th red night.",
   "waiting": [
     {
       "link": "https://github.com/taxiway-sh/taxiway/actions/runs/48255771306",
@@ -20,7 +20,7 @@
   "frictions": [
     {
       "kind": "check-not-run",
-      "summary": "Scheduled workflows started late again on 12-09 (06:47-07:52 UTC) and none for 12-10 had started by 04:12 UTC.",
+      "summary": "Scheduled workflows for 12-10 had not started by 07:05 UTC; fourth late night in a row after 12-07.",
       "link": "https://github.com/taxiway-sh/taxiway/actions"
     }
   ],
