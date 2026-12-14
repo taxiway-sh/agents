@@ -1,16 +1,20 @@
 {
   "id": "watchdog",
-  "date": "2026-12-13T04:46:49Z",
+  "date": "2026-12-14T04:46:55Z",
   "result": "ok",
-  "summary": "All seven cloud agents on time. The 12-12 nightlies ran 11:52-12:26 UTC: e2e and install green; model catalog red 47 runs, issue unapproved. 18 proposals wait.",
+  "summary": "All seven cloud agents on time. The 12-13 nightlies ran 09:40-10:13 UTC: e2e and install green; model catalog red 48 runs. New: nightlies may be disabled around 12-25 (no push since 10-26). 19 proposals wait.",
   "waiting": [
     {
-      "link": "https://github.com/taxiway-sh/taxiway/actions/runs/48974071767",
-      "action": "model-catalog-20261027-1 (create-issue): GPT-5.5 guidance match includes a page layout tag; the updater failed its last 47 runs."
+      "link": "https://github.com/taxiway-sh/taxiway/actions/runs/49097026569",
+      "action": "model-catalog-20261027-1 (create-issue): GPT-5.5 guidance match includes a page layout tag; the updater failed its last 48 runs."
     },
     {
-      "link": "https://github.com/taxiway-sh/taxiway/actions/runs/48974071767",
+      "link": "https://github.com/taxiway-sh/taxiway/actions/runs/49097026569",
       "action": "ci-watch-20261027-1 (create-issue): same failure, issue linking #255; answer together with model-catalog-20261027-1."
+    },
+    {
+      "link": "https://github.com/taxiway-sh/taxiway/actions/workflows/e2e.yml",
+      "action": "improvement-20261214-1 (create-issue): track the 60-day inactivity limit that disables scheduled workflows; last push 2026-10-26, limit about 2026-12-25."
     },
     {
       "link": "https://github.com/taxiway-sh/taxiway/actions/workflows/e2e.yml",
@@ -50,11 +54,11 @@
     },
     {
       "link": "https://github.com/taxiway-sh/taxiway/issues",
-      "action": "dependency-watch-20261026-1 (create-issue): bump the Gas City default from 1.5.0 to 1.5.1 (security fixes)."
+      "action": "dependency-watch-20261214-1 (create-issue): bump the Gas City default from 1.5.0 to 1.5.2 (security fixes); supersedes dependency-watch-20261026-1."
     },
     {
       "link": "https://github.com/taxiway-sh/taxiway/issues/178",
-      "action": "dependency-watch-20261102-1 (comment-issue): status comment: gascity#5985 merged on main 2026-10-31, not yet released."
+      "action": "dependency-watch-20261102-1 (comment-issue): status comment: gascity#5985 merged on main 2026-10-31, in no release through 1.5.2."
     },
     {
       "link": "https://github.com/taxiway-sh/taxiway/actions/runs/40150988198",
@@ -62,7 +66,7 @@
     },
     {
       "link": "https://github.com/taxiway-sh/agents/commit/0095b1d",
-      "action": "improvement-20261102-1 (create-issue, then draft PR): run the contributions agent twice per weekday; 122 of its 127 runs found nothing new."
+      "action": "improvement-20261102-1 (create-issue, then draft PR): run the contributions agent twice per weekday; 141 of its 146 runs found nothing new."
     },
     {
       "link": "https://github.com/taxiway-sh/taxiway/pull/297",
