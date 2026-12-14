@@ -1,9 +1,13 @@
 {
   "id": "improvement",
-  "date": "2026-12-07T03:46:12Z",
+  "date": "2026-12-14T03:46:16Z",
   "result": "ok",
-  "summary": "Week 2026-11-30..12-07: sixth week with no PRs merged and no maintainer answers; nightlies started anywhere from 03:16 to 21:34 UTC, so two new proposals replace one; seven proposals wait.",
+  "summary": "Week 2026-12-07..14: seventh week with no PRs merged and no maintainer answers; last push 2026-10-26, so GitHub may disable the nightlies around 2026-12-25; one new proposal, eight wait.",
   "waiting": [
+    {
+      "link": "https://github.com/taxiway-sh/taxiway/actions/workflows/e2e.yml",
+      "action": "improvement-20261214-1 (create-issue): track the 60-day inactivity limit that disables scheduled workflows; last push 2026-10-26, limit about 2026-12-25."
+    },
     {
       "link": "https://github.com/taxiway-sh/taxiway/actions/workflows/e2e.yml",
       "action": "improvement-20261207-1 (create-issue, then change-agent-system draft PR): ci-watch checks each nightly not yet reported, whatever its date; supersedes improvement-20261123-1."
@@ -18,7 +22,7 @@
     },
     {
       "link": "https://github.com/taxiway-sh/agents/commit/0095b1d",
-      "action": "improvement-20261102-1 (create-issue, then change-agent-system draft PR): run contributions twice per weekday, not four times; 122 of 127 runs since 2026-10-21 found nothing new."
+      "action": "improvement-20261102-1 (create-issue, then change-agent-system draft PR): run contributions twice per weekday, not four times; 141 of 146 runs since 2026-10-21 found nothing new."
     },
     {
       "link": "https://github.com/taxiway-sh/taxiway/pull/297",
