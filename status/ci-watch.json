@@ -1,8 +1,8 @@
 {
   "id": "ci-watch",
-  "date": "2026-12-16T04:05:30Z",
+  "date": "2026-12-16T07:05:18Z",
   "result": "partial",
-  "summary": "12-15 runs started at 16:02-16:59 UTC: e2e green; install red on a 20th macOS Lima boot stall and a macOS/docker Colima daemon lost during image pulls (first seen); model catalog red for the 50th night.",
+  "summary": "No 12-16 scheduled run started at 07:05 UTC; checked tomorrow morning. 12-15: e2e green, install red on a macOS Lima boot stall and a macOS/docker Colima daemon loss, model catalog red for the 50th night.",
   "waiting": [
     {
       "link": "https://github.com/taxiway-sh/taxiway/actions/runs/49596376151",
@@ -20,7 +20,7 @@
   "frictions": [
     {
       "kind": "check-not-run",
-      "summary": "Scheduled workflows for 12-15 started only at 16:02-16:59 UTC and none for 12-16 had started by 04:05 UTC; late every night since 12-08.",
+      "summary": "Scheduled workflows for 12-16 had not started by 07:05 UTC; late every night since 12-08.",
       "link": "https://github.com/taxiway-sh/taxiway/actions"
     }
   ],
