@@ -1,11 +1,11 @@
 {
   "id": "model-catalog",
-  "date": "2026-12-16T03:50:47Z",
+  "date": "2026-12-17T03:50:44Z",
   "result": "partial",
-  "summary": "Latest updater run (started 2026-12-15 16:59 UTC, cron 23:37) failed on the ChatGPT GPT-5.5 notice, fiftieth day in a row; scheduled runs keep starting hours late. No review PR; #303 still draft.",
+  "summary": "Updater runs started 2026-12-16 10:16 and 2026-12-17 03:28 UTC both failed on the ChatGPT GPT-5.5 notice, fifty-second day in a row. No review PR; #303 still draft.",
   "waiting": [
     {
-      "link": "https://github.com/taxiway-sh/taxiway/actions/runs/49596376151",
+      "link": "https://github.com/taxiway-sh/taxiway/actions/runs/49967929888",
       "action": "create-issue (model-catalog-20261027-1): GPT-5.5 guidance match includes a page layout tag; the updater fails on every run until fixed."
     },
     {
