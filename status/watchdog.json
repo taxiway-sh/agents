@@ -1,15 +1,15 @@
 {
   "id": "watchdog",
-  "date": "2026-12-17T04:46:30Z",
+  "date": "2026-12-18T04:46:32Z",
   "result": "ok",
-  "summary": "All seven cloud agents on time. Two nightly rounds (12-16, 12-17 02:29-03:28 UTC): e2e green both; install green then red on a Homebrew Go fetch timeout; model catalog red 52 runs. Nightlies may be disabled ~12-25.",
+  "summary": "All seven cloud agents on time. The 12-17 nightlies ran 01:29-02:39 UTC on 12-18: e2e and install green; model catalog red 53 runs, issue unapproved. Nightlies may be disabled ~12-25. 19 proposals wait.",
   "waiting": [
     {
-      "link": "https://github.com/taxiway-sh/taxiway/actions/runs/49967929888",
-      "action": "model-catalog-20261027-1 (create-issue): GPT-5.5 guidance match includes a page layout tag; the updater failed its last 52 runs."
+      "link": "https://github.com/taxiway-sh/taxiway/actions/runs/50211123023",
+      "action": "model-catalog-20261027-1 (create-issue): GPT-5.5 guidance match includes a page layout tag; the updater failed its last 53 runs."
     },
     {
-      "link": "https://github.com/taxiway-sh/taxiway/actions/runs/49967929888",
+      "link": "https://github.com/taxiway-sh/taxiway/actions/runs/50211123023",
       "action": "ci-watch-20261027-1 (create-issue): same failure, issue linking #255; answer together with model-catalog-20261027-1."
     },
     {
