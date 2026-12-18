@@ -1,11 +1,11 @@
 {
   "id": "ci-watch",
-  "date": "2026-12-17T04:05:36Z",
+  "date": "2026-12-18T04:05:21Z",
   "result": "ok",
-  "summary": "Runs back on time on 12-17. e2e green 12-16 and 12-17; install green 12-16, red 12-17 when Homebrew built docker-compose from source on Intel macOS and a Go module fetch timed out; model catalog red, 52nd night.",
+  "summary": "e2e and install green; model catalog red for the 53rd night on the ChatGPT ContentModeSwitch change, still without an issue. Runs on time for the second night.",
   "waiting": [
     {
-      "link": "https://github.com/taxiway-sh/taxiway/actions/runs/49967929888",
+      "link": "https://github.com/taxiway-sh/taxiway/actions/runs/50211123023",
       "action": "ci-watch-20261027-1 (create-issue): open an issue linking #255: the GPT-5.5 guidance pin breaks on a changed ContentModeSwitch tag."
     },
     {
