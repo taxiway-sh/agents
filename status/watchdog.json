@@ -1,15 +1,15 @@
 {
   "id": "watchdog",
-  "date": "2026-12-18T04:46:32Z",
+  "date": "2026-12-19T04:46:53Z",
   "result": "ok",
-  "summary": "All seven cloud agents on time. The 12-17 nightlies ran 01:29-02:39 UTC on 12-18: e2e and install green; model catalog red 53 runs, issue unapproved. Nightlies may be disabled ~12-25. 19 proposals wait.",
+  "summary": "All seven cloud agents on time. The 12-18 nightlies ran 01:21-02:33 UTC on 12-19: e2e green, install red on a 21st Lima stall, model catalog red 54 runs. Nightlies may be disabled ~12-25. 19 proposals wait.",
   "waiting": [
     {
-      "link": "https://github.com/taxiway-sh/taxiway/actions/runs/50211123023",
-      "action": "model-catalog-20261027-1 (create-issue): GPT-5.5 guidance match includes a page layout tag; the updater failed its last 53 runs."
+      "link": "https://github.com/taxiway-sh/taxiway/actions/runs/50432304223",
+      "action": "model-catalog-20261027-1 (create-issue): GPT-5.5 guidance match includes a page layout tag; the updater failed its last 54 runs."
     },
     {
-      "link": "https://github.com/taxiway-sh/taxiway/actions/runs/50211123023",
+      "link": "https://github.com/taxiway-sh/taxiway/actions/runs/50432304223",
       "action": "ci-watch-20261027-1 (create-issue): same failure, issue linking #255; answer together with model-catalog-20261027-1."
     },
     {
@@ -34,7 +34,7 @@
     },
     {
       "link": "https://github.com/taxiway-sh/taxiway/issues/99",
-      "action": "ci-watch-20261216-1 (comment-issue): add to #99 20 macOS Lima boot stalls (10-24 to 12-15), the first Linux one (12-14), the 12-09 slow boot and 5 lost runners."
+      "action": "ci-watch-20261219-1 (comment-issue): add to #99 21 macOS Lima boot stalls (10-24 to 12-19), the first Linux one (12-14), the 12-09 slow boot and 5 lost runners."
     },
     {
       "link": "https://github.com/taxiway-sh/taxiway/issues/315",
