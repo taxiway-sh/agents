@@ -1,11 +1,11 @@
 {
   "id": "ci-watch",
-  "date": "2026-12-19T04:05:27Z",
+  "date": "2026-12-20T04:05:35Z",
   "result": "ok",
-  "summary": "e2e green; install red on a 21st macOS Lima boot stall; model catalog red for the 54th night on the ChatGPT ContentModeSwitch change, still without an issue.",
+  "summary": "e2e green; install red on a Lima boot stall on Windows WSL2 / lima, first seen there (after macOS and Linux); model catalog red for the 55th night, still without an issue.",
   "waiting": [
     {
-      "link": "https://github.com/taxiway-sh/taxiway/actions/runs/50432304223",
+      "link": "https://github.com/taxiway-sh/taxiway/actions/runs/50569461850",
       "action": "ci-watch-20261027-1 (create-issue): open an issue linking #255: the GPT-5.5 guidance pin breaks on a changed ContentModeSwitch tag."
     },
     {
@@ -14,7 +14,7 @@
     },
     {
       "link": "https://github.com/taxiway-sh/taxiway/issues/99",
-      "action": "ci-watch-20261219-1 (comment-issue): add to #99 21 macOS Lima boot stalls (10-24 to 12-19), the first Linux one (12-14), the 12-09 slow boot, 5 lost runners; supersedes -20261216-1."
+      "action": "ci-watch-20261220-1 (comment-issue): add to #99 Lima boot stalls: 21 macOS (10-24 to 12-19), Linux 12-14, Windows WSL2 12-20; 12-09 slow boot; 5 lost runners; supersedes -20261219-1."
     }
   ],
   "promptVersion": "b84fc74ceb53afbd14cb67bcaec7e22a37892757"
