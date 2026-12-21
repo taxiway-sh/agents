@@ -1,11 +1,11 @@
 {
   "id": "ci-watch",
-  "date": "2026-12-20T04:05:35Z",
+  "date": "2026-12-21T04:05:33Z",
   "result": "ok",
-  "summary": "e2e green; install red on a Lima boot stall on Windows WSL2 / lima, first seen there (after macOS and Linux); model catalog red for the 55th night, still without an issue.",
+  "summary": "e2e and install green; model catalog red for the 56th night on the ChatGPT ContentModeSwitch change, still without an issue.",
   "waiting": [
     {
-      "link": "https://github.com/taxiway-sh/taxiway/actions/runs/50569461850",
+      "link": "https://github.com/taxiway-sh/taxiway/actions/runs/50715117088",
       "action": "ci-watch-20261027-1 (create-issue): open an issue linking #255: the GPT-5.5 guidance pin breaks on a changed ContentModeSwitch tag."
     },
     {
