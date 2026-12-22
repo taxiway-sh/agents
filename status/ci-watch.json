@@ -1,11 +1,11 @@
 {
   "id": "ci-watch",
-  "date": "2026-12-22T04:05:31Z",
-  "result": "partial",
-  "summary": "e2e green; install still running and tonight's model catalog run not started at 04:05 UTC, both rechecked at 07:05. Model catalog red 56 nights through 12-21 on the ChatGPT ContentModeSwitch change.",
+  "date": "2026-12-22T07:05:35Z",
+  "result": "ok",
+  "summary": "e2e green; install red because the macOS/docker runner lost contact with GitHub (no log); model catalog red for the 57th night on the ChatGPT ContentModeSwitch change, still without an issue.",
   "waiting": [
     {
-      "link": "https://github.com/taxiway-sh/taxiway/actions/runs/50715117088",
+      "link": "https://github.com/taxiway-sh/taxiway/actions/runs/50968968706",
       "action": "ci-watch-20261027-1 (create-issue): open an issue linking #255: the GPT-5.5 guidance pin breaks on a changed ContentModeSwitch tag."
     },
     {
@@ -15,6 +15,13 @@
     {
       "link": "https://github.com/taxiway-sh/taxiway/issues/99",
       "action": "ci-watch-20261220-1 (comment-issue): add to #99 Lima boot stalls: 21 macOS (10-24 to 12-19), Linux 12-14, Windows WSL2 12-20; 12-09 slow boot; 5 lost runners; supersedes -20261219-1."
+    }
+  ],
+  "frictions": [
+    {
+      "kind": "check-not-run",
+      "summary": "12-22 install macOS/docker runner lost communication with GitHub; the job left a 228-byte log, so it could not be diagnosed.",
+      "link": "https://github.com/taxiway-sh/taxiway/actions/runs/50964044966"
     }
   ],
   "promptVersion": "b84fc74ceb53afbd14cb67bcaec7e22a37892757"
