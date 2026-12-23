@@ -1,8 +1,8 @@
 {
   "id": "triage",
-  "date": "2026-12-22T04:16:00Z",
+  "date": "2026-12-23T04:16:00Z",
   "result": "ok",
-  "summary": "No backlog change since 2026-10-26 (forty-first quiet run); triage-20261026-1 and -2 still await the maintainer; fix PRs #303-#312 idle since 2026-10-24.",
+  "summary": "PR #305 merged, closing #296; ranked list now #137, #288, #315, #166. triage-20261026-1 and -2 still await the maintainer; fix PRs #303, #304, #306-#312 idle since 2026-10-24.",
   "waiting": [
     {
       "link": "https://github.com/taxiway-sh/taxiway/issues/315",
@@ -13,7 +13,7 @@
       "action": "triage-20261026-2: add documentation and capability:contributing"
     }
   ],
-  "promptVersion": "b84fc74ceb53afbd14cb67bcaec7e22a37892757",
+  "promptVersion": "1cd42aaa30744f06191e60394a54ec47a22a55e9",
   "approvals": [],
   "frictions": [
     {
