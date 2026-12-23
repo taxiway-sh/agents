@@ -1,20 +1,20 @@
 {
   "id": "watchdog",
-  "date": "2026-12-22T04:46:50Z",
+  "date": "2026-12-23T04:47:04Z",
   "result": "ok",
-  "summary": "All seven cloud agents on time. The 12-21 nightlies ran 03:21-04:06 UTC on 12-22: e2e green, install red (ci-watch rechecks at 07:05), model catalog red 57 runs. Nightlies may be disabled about 12-25 (3 days).",
+  "summary": "All seven cloud agents on time. #305 merged to taxiway main 12-22, so the nightlies are no longer at risk of being disabled on 12-25. 12-23 nightlies: e2e and install green; model catalog red 58 runs. 19 proposals wait.",
   "waiting": [
     {
-      "link": "https://github.com/taxiway-sh/taxiway/actions/runs/50968968706",
-      "action": "model-catalog-20261027-1 (create-issue): GPT-5.5 guidance match includes a page layout tag; the updater failed its last 57 runs."
+      "link": "https://github.com/taxiway-sh/taxiway/actions/runs/51239105609",
+      "action": "model-catalog-20261027-1 (create-issue): GPT-5.5 guidance match includes a page layout tag; the updater failed its last 58 runs."
     },
     {
-      "link": "https://github.com/taxiway-sh/taxiway/actions/runs/50968968706",
+      "link": "https://github.com/taxiway-sh/taxiway/actions/runs/51239105609",
       "action": "ci-watch-20261027-1 (create-issue): same failure, issue linking #255; answer together with model-catalog-20261027-1."
     },
     {
       "link": "https://github.com/taxiway-sh/taxiway/actions/workflows/e2e.yml",
-      "action": "improvement-20261214-1 (create-issue): track the 60-day inactivity limit that disables scheduled workflows; last push 2026-10-26, limit about 2026-12-25."
+      "action": "improvement-20261214-1 (create-issue): track the 60-day inactivity limit on scheduled workflows; #305 merged 12-22, so the limit moves to about 2027-02-20."
     },
     {
       "link": "https://github.com/taxiway-sh/taxiway/actions/workflows/e2e.yml",
@@ -85,5 +85,5 @@
       "action": "Machine offline: no status/machine.json yet; 0 pending queue items. Follow Machine setup."
     }
   ],
-  "promptVersion": "b84fc74ceb53afbd14cb67bcaec7e22a37892757"
+  "promptVersion": "1cd42aaa30744f06191e60394a54ec47a22a55e9"
 }
