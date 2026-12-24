@@ -1,8 +1,8 @@
 {
   "id": "triage",
-  "date": "2026-12-23T04:16:00Z",
+  "date": "2026-12-24T04:16:00Z",
   "result": "ok",
-  "summary": "PR #305 merged, closing #296; ranked list now #137, #288, #315, #166. triage-20261026-1 and -2 still await the maintainer; fix PRs #303, #304, #306-#312 idle since 2026-10-24.",
+  "summary": "No backlog change since 2026-12-22; ranked list #137, #288, #315, #166. triage-20261026-1 and -2 still await the maintainer; fix PRs #303, #304, #306-#312 idle since 2026-10-24.",
   "waiting": [
     {
       "link": "https://github.com/taxiway-sh/taxiway/issues/315",
