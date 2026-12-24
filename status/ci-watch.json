@@ -1,11 +1,11 @@
 {
   "id": "ci-watch",
-  "date": "2026-12-23T04:05:28Z",
-  "result": "ok",
-  "summary": "e2e and install green on 1cd42aa (#305, closes #296); model catalog red for the 58th night on the ChatGPT ContentModeSwitch change, still without an issue.",
+  "date": "2026-12-24T04:05:46Z",
+  "result": "partial",
+  "summary": "e2e green; install macOS/docker red when Homebrew built docker-compose from source on Intel macOS and Go fetches timed out (2nd time), macOS/lima still running at 04:05; model catalog red, 59th night.",
   "waiting": [
     {
-      "link": "https://github.com/taxiway-sh/taxiway/actions/runs/51239105609",
+      "link": "https://github.com/taxiway-sh/taxiway/actions/runs/51502267650",
       "action": "ci-watch-20261027-1 (create-issue): open an issue linking #255: the GPT-5.5 guidance pin breaks on a changed ContentModeSwitch tag."
     },
     {
@@ -15,6 +15,10 @@
     {
       "link": "https://github.com/taxiway-sh/taxiway/issues/99",
       "action": "ci-watch-20261220-1 (comment-issue): add to #99 Lima boot stalls: 21 macOS (10-24 to 12-19), Linux 12-14, Windows WSL2 12-20; 12-09 slow boot; 5 lost runners; supersedes -20261219-1."
+    },
+    {
+      "link": "https://github.com/taxiway-sh/taxiway/actions/runs/51495811726",
+      "action": "ci-watch-20261224-1 (create-issue): open an issue: on Intel macOS (Homebrew Tier 3) install jobs build docker-compose from source and fail on Go fetch timeouts (12-17, 12-24)."
     }
   ],
   "promptVersion": "1cd42aaa30744f06191e60394a54ec47a22a55e9"
