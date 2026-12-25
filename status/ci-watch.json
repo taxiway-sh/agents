@@ -1,11 +1,11 @@
 {
   "id": "ci-watch",
-  "date": "2026-12-24T07:05:39Z",
+  "date": "2026-12-25T04:05:46Z",
   "result": "ok",
-  "summary": "e2e green; install red: macOS/docker on a Homebrew source build of docker-compose (Go fetch timeouts), macOS/lima runner lost after 85 min (no log); model catalog red, 59th night.",
+  "summary": "All red: e2e claude-code Up readiness prompt never submitted (first seen); install macOS/lima 22nd Lima boot stall and macOS/docker runner lost; model catalog red for the 60th night.",
   "waiting": [
     {
-      "link": "https://github.com/taxiway-sh/taxiway/actions/runs/51502267650",
+      "link": "https://github.com/taxiway-sh/taxiway/actions/runs/51716016468",
       "action": "ci-watch-20261027-1 (create-issue): open an issue linking #255: the GPT-5.5 guidance pin breaks on a changed ContentModeSwitch tag."
     },
     {
@@ -14,7 +14,7 @@
     },
     {
       "link": "https://github.com/taxiway-sh/taxiway/issues/99",
-      "action": "ci-watch-20261224-2 (comment-issue): add to #99 Lima boot stalls: 21 macOS (10-24 to 12-19), Linux 12-14, Windows WSL2 12-20; 12-09 slow boot; 6 lost runners; supersedes -20261220-1."
+      "action": "ci-watch-20261225-1 (comment-issue): add to #99 Lima boot stalls: 22 macOS (10-24 to 12-25), Linux 12-14, Windows WSL2 12-20; 12-09 slow boot; 6 lost runners; supersedes -20261224-2."
     },
     {
       "link": "https://github.com/taxiway-sh/taxiway/actions/runs/51495811726",
@@ -24,8 +24,8 @@
   "frictions": [
     {
       "kind": "check-not-run",
-      "summary": "12-24 install macOS/lima runner lost communication with GitHub after about 85 minutes; the job left a 228-byte log, so it could not be diagnosed.",
-      "link": "https://github.com/taxiway-sh/taxiway/actions/runs/51495811726"
+      "summary": "12-25 install macOS/docker runner lost communication with GitHub; the job left a 228-byte log, so it could not be diagnosed.",
+      "link": "https://github.com/taxiway-sh/taxiway/actions/runs/51711882092"
     }
   ],
   "promptVersion": "1cd42aaa30744f06191e60394a54ec47a22a55e9"
