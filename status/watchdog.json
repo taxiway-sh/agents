@@ -1,12 +1,12 @@
 {
   "id": "watchdog",
-  "date": "2026-12-25T04:46:56Z",
+  "date": "2026-12-26T04:46:50Z",
   "result": "ok",
-  "summary": "All seven cloud agents on time. 12-25 nightlies all red: e2e claude-code readiness prompt never submitted (new), install 22nd Lima stall plus a lost macOS runner, model catalog 60th failure. 20 proposals wait.",
+  "summary": "All seven cloud agents on time. 12-26 nightlies all red: e2e claude-code readiness hang again (new ci-watch proposal), install lost macOS runner, model catalog 61st failure. 21 proposals wait.",
   "waiting": [
     {
-      "link": "https://github.com/taxiway-sh/taxiway/actions/runs/51716016468",
-      "action": "model-catalog-20261027-1 with ci-watch-20261027-1 (create-issue, answer together): GPT-5.5 guidance match includes a page layout tag; the updater failed its last 60 runs."
+      "link": "https://github.com/taxiway-sh/taxiway/actions/runs/51889324842",
+      "action": "model-catalog-20261027-1 with ci-watch-20261027-1 (create-issue, answer together): GPT-5.5 guidance match includes a page layout tag; the updater failed its last 61 runs."
     },
     {
       "link": "https://github.com/taxiway-sh/taxiway/actions/workflows/e2e.yml",
@@ -22,15 +22,15 @@
     },
     {
       "link": "https://github.com/taxiway-sh/taxiway/actions/runs/42942611277",
-      "action": "improvement-20261116-1 (create-issue): have e2e.yml collect sanitized lab container logs on failure, as install.yml does."
+      "action": "improvement-20261116-1 with ci-watch-20261111-1 (create-issue): langfuse-web exited after init on 11-11 with no logs; have e2e.yml collect sanitized container logs on failure."
     },
     {
-      "link": "https://github.com/taxiway-sh/taxiway/actions/runs/42942611277",
-      "action": "ci-watch-20261111-1 (create-issue): codex Up E2E found langfuse-web exited after init on 11-11; no container logs captured."
+      "link": "https://github.com/taxiway-sh/taxiway/actions/runs/51883369671",
+      "action": "ci-watch-20261226-1 (create-issue): claude-code Up E2E readiness prompt stays unsubmitted in the TUI, no response in 80 s (12-25, 12-26)."
     },
     {
       "link": "https://github.com/taxiway-sh/taxiway/issues/99",
-      "action": "ci-watch-20261225-1 (comment-issue): add to #99 Lima boot stalls: 22 macOS (10-24 to 12-25), Linux 12-14, Windows WSL2 12-20; the 12-09 slow boot; 6 lost runners."
+      "action": "ci-watch-20261226-2 (comment-issue): add to #99 Lima boot stalls: 22 macOS (10-24 to 12-25), Linux 12-14, Windows WSL2 12-20; the 12-09 slow boot; 7 lost runners."
     },
     {
       "link": "https://github.com/taxiway-sh/taxiway/actions/runs/51495811726",
