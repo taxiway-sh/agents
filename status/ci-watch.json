@@ -1,12 +1,16 @@
 {
   "id": "ci-watch",
-  "date": "2026-12-25T04:05:46Z",
+  "date": "2026-12-26T04:05:51Z",
   "result": "ok",
-  "summary": "All red: e2e claude-code Up readiness prompt never submitted (first seen); install macOS/lima 22nd Lima boot stall and macOS/docker runner lost; model catalog red for the 60th night.",
+  "summary": "All red: e2e claude-code Up readiness prompt left unsubmitted again (2nd night, same commit, pin and image as the 12-24 pass); install macOS/lima runner lost; model catalog red for the 61st night.",
   "waiting": [
     {
-      "link": "https://github.com/taxiway-sh/taxiway/actions/runs/51716016468",
+      "link": "https://github.com/taxiway-sh/taxiway/actions/runs/51889324842",
       "action": "ci-watch-20261027-1 (create-issue): open an issue linking #255: the GPT-5.5 guidance pin breaks on a changed ContentModeSwitch tag."
+    },
+    {
+      "link": "https://github.com/taxiway-sh/taxiway/actions/runs/51883369671",
+      "action": "ci-watch-20261226-1 (create-issue): open an issue: claude-code Up E2E readiness prompt stays unsubmitted in the TUI, no response in 80 s (12-25, 12-26)."
     },
     {
       "link": "https://github.com/taxiway-sh/taxiway/actions/runs/42942611277",
@@ -14,7 +18,7 @@
     },
     {
       "link": "https://github.com/taxiway-sh/taxiway/issues/99",
-      "action": "ci-watch-20261225-1 (comment-issue): add to #99 Lima boot stalls: 22 macOS (10-24 to 12-25), Linux 12-14, Windows WSL2 12-20; 12-09 slow boot; 6 lost runners; supersedes -20261224-2."
+      "action": "ci-watch-20261226-2 (comment-issue): add to #99 Lima boot stalls: 22 macOS (10-24 to 12-25), Linux 12-14, Windows WSL2 12-20; 12-09 slow boot; 7 lost runners; supersedes -20261225-1."
     },
     {
       "link": "https://github.com/taxiway-sh/taxiway/actions/runs/51495811726",
@@ -24,8 +28,8 @@
   "frictions": [
     {
       "kind": "check-not-run",
-      "summary": "12-25 install macOS/docker runner lost communication with GitHub; the job left a 228-byte log, so it could not be diagnosed.",
-      "link": "https://github.com/taxiway-sh/taxiway/actions/runs/51711882092"
+      "summary": "12-26 install macOS/lima runner lost communication with GitHub; the job left a 228-byte log, so it could not be diagnosed.",
+      "link": "https://github.com/taxiway-sh/taxiway/actions/runs/51885216906"
     }
   ],
   "promptVersion": "1cd42aaa30744f06191e60394a54ec47a22a55e9"
