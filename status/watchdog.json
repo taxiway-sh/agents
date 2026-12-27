@@ -1,12 +1,12 @@
 {
   "id": "watchdog",
-  "date": "2026-12-26T04:46:50Z",
+  "date": "2026-12-27T04:47:45Z",
   "result": "ok",
-  "summary": "All seven cloud agents on time. 12-26 nightlies all red: e2e claude-code readiness hang again (new ci-watch proposal), install lost macOS runner, model catalog 61st failure. 21 proposals wait.",
+  "summary": "All seven cloud agents on time. 19 PRs merged on taxiway main. 12-27 nightlies: e2e green again; install red on a 23rd macOS Lima stall; model catalog red for the 62nd night, draft fix #365 open. 21 proposals wait.",
   "waiting": [
     {
-      "link": "https://github.com/taxiway-sh/taxiway/actions/runs/51889324842",
-      "action": "model-catalog-20261027-1 with ci-watch-20261027-1 (create-issue, answer together): GPT-5.5 guidance match includes a page layout tag; the updater failed its last 61 runs."
+      "link": "https://github.com/taxiway-sh/taxiway/pull/365",
+      "action": "model-catalog-20261027-1 with ci-watch-20261027-1 (create-issue, answer together): GPT-5.5 notice breaks the updater, red 62 runs; draft #365 fixes it, so likely withdraw."
     },
     {
       "link": "https://github.com/taxiway-sh/taxiway/actions/workflows/e2e.yml",
@@ -30,7 +30,7 @@
     },
     {
       "link": "https://github.com/taxiway-sh/taxiway/issues/99",
-      "action": "ci-watch-20261226-2 (comment-issue): add to #99 Lima boot stalls: 22 macOS (10-24 to 12-25), Linux 12-14, Windows WSL2 12-20; the 12-09 slow boot; 7 lost runners."
+      "action": "ci-watch-20261227-1 (comment-issue): add to #99 Lima boot stalls: 23 macOS (to 12-27), Linux 12-14, WSL2 12-20; 7 lost runners; link #272, #352, #354."
     },
     {
       "link": "https://github.com/taxiway-sh/taxiway/actions/runs/51495811726",
@@ -85,5 +85,5 @@
       "action": "Machine offline: no status/machine.json yet; 0 pending queue items. Follow Machine setup."
     }
   ],
-  "promptVersion": "1cd42aaa30744f06191e60394a54ec47a22a55e9"
+  "promptVersion": "4e2c85daba8f1a87f1d3082e8d8460b14b3afeb2"
 }
