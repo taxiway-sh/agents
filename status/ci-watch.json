@@ -1,16 +1,12 @@
 {
   "id": "ci-watch",
-  "date": "2026-12-27T04:05:55Z",
+  "date": "2026-12-28T04:05:40Z",
   "result": "ok",
-  "summary": "On 024c1fd: e2e green (claude-code readiness probe passed again); install red on a 23rd macOS Lima boot stall; model catalog red for the 62nd night, draft #365 now addresses it.",
+  "summary": "On 4887ece: e2e and install green. Model catalog now opens #390 and stops on purpose on a new ChatGPT notice (GPT-5.6 Sol and Terra). #365 and #368 fixed two earlier failures.",
   "waiting": [
     {
-      "link": "https://github.com/taxiway-sh/taxiway/pull/365",
-      "action": "ci-watch-20261027-1 (create-issue): issue for the GPT-5.5 notice breaking the catalog; draft #365 now fixes it, so withdraw unless you still want an issue."
-    },
-    {
-      "link": "https://github.com/taxiway-sh/taxiway/actions/runs/51883369671",
-      "action": "ci-watch-20261226-1 (create-issue): open an issue: claude-code Up E2E readiness prompt stays unsubmitted in the TUI, no response in 80 s (12-25, 12-26)."
+      "link": "https://github.com/taxiway-sh/taxiway/pull/390",
+      "action": "Maintainer: review #390 and record the GPT-5.6 Sol and Terra retirement notice (key 18813aef3d51) in read-notices.txt; the catalog job stays red until then."
     },
     {
       "link": "https://github.com/taxiway-sh/taxiway/actions/runs/42942611277",
@@ -25,5 +21,5 @@
       "action": "ci-watch-20261224-1 (create-issue): open an issue: on Intel macOS (Homebrew Tier 3) install jobs build docker-compose from source and fail on Go fetch timeouts (12-17, 12-24)."
     }
   ],
-  "promptVersion": "0c0336147bb5fba5128195068fd30ba4f243c681"
+  "promptVersion": "4887ece4259fce22d0799ff6f75400241ce063f0"
 }
