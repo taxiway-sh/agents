@@ -1,48 +1,36 @@
 {
   "id": "watchdog",
-  "date": "2026-12-27T04:47:45Z",
+  "date": "2026-12-28T04:47:10Z",
   "result": "ok",
-  "summary": "All seven cloud agents on time. 19 PRs merged on taxiway main. 12-27 nightlies: e2e green again; install red on a 23rd macOS Lima stall; model catalog red for the 62nd night, draft fix #365 open. 21 proposals wait.",
+  "summary": "All seven cloud agents on time; triage heartbeat date is 13 min after its commit. 12-28 nightlies: e2e and install green; model catalog red on an unread GPT-5.6 notice, draft #390 waits on you. 19 waiting items plus machine.",
   "waiting": [
     {
-      "link": "https://github.com/taxiway-sh/taxiway/pull/365",
-      "action": "model-catalog-20261027-1 with ci-watch-20261027-1 (create-issue, answer together): GPT-5.5 notice breaks the updater, red 62 runs; draft #365 fixes it, so likely withdraw."
+      "link": "https://github.com/taxiway-sh/taxiway/pull/390",
+      "action": "model-catalog-20261228-1 with ci-watch (create-issue, answer together): record the GPT-5.6 Sol/Terra notice (key 18813aef3d51) in read-notices.txt; catalog stays red until then."
     },
     {
-      "link": "https://github.com/taxiway-sh/taxiway/actions/workflows/e2e.yml",
-      "action": "improvement-20261214-1 (create-issue): track the 60-day inactivity limit on scheduled workflows; #305 merged 12-22, so the limit moves to about 2027-02-20."
-    },
-    {
-      "link": "https://github.com/taxiway-sh/taxiway/actions/workflows/e2e.yml",
-      "action": "improvement-20261207-1 (create-issue, then draft PR): ci-watch checks each nightly not yet reported, whatever its date; supersedes improvement-20261123-1."
-    },
-    {
-      "link": "https://github.com/taxiway-sh/agents/commit/7e278e0",
-      "action": "improvement-20261207-2 (create-issue): replace the retired GitHub MCP tools with gh api REST in taxiway-triage, taxiway-intake and cloud-environment.md."
+      "link": "https://github.com/taxiway-sh/taxiway/pull/390",
+      "action": "#390 choice with model-catalog-20261228-2 (create-issue): #390 names replacement claude-sonnet-5-6, absent from the catalog; decide, then mark-pr-ready."
     },
     {
       "link": "https://github.com/taxiway-sh/taxiway/actions/runs/42942611277",
       "action": "improvement-20261116-1 with ci-watch-20261111-1 (create-issue): langfuse-web exited after init on 11-11 with no logs; have e2e.yml collect sanitized container logs on failure."
     },
     {
-      "link": "https://github.com/taxiway-sh/taxiway/actions/runs/51883369671",
-      "action": "ci-watch-20261226-1 (create-issue): claude-code Up E2E readiness prompt stays unsubmitted in the TUI, no response in 80 s (12-25, 12-26)."
-    },
-    {
       "link": "https://github.com/taxiway-sh/taxiway/issues/99",
-      "action": "ci-watch-20261227-1 (comment-issue): add to #99 Lima boot stalls: 23 macOS (to 12-27), Linux 12-14, WSL2 12-20; 7 lost runners; link #272, #352, #354."
+      "action": "ci-watch-20261227-1 (comment-issue) with improvement-20261228-3 (create-issue): Lima stalls for #99 (23 macOS, Linux, WSL2); track the 7+ lost macOS runners; answer together."
     },
     {
       "link": "https://github.com/taxiway-sh/taxiway/actions/runs/51495811726",
       "action": "ci-watch-20261224-1 (create-issue): on Intel macOS install jobs build docker-compose from source via Homebrew and fail on Go fetch timeouts (12-17, 12-24)."
     },
     {
-      "link": "https://github.com/taxiway-sh/taxiway/issues/315",
-      "action": "triage-20261026-1: add priority:p1, remove needs-triage."
+      "link": "https://github.com/taxiway-sh/taxiway/issues/334",
+      "action": "triage-20261228-1: add priority:p2, remove needs-triage."
     },
     {
-      "link": "https://github.com/taxiway-sh/taxiway/pull/316",
-      "action": "triage-20261026-2: add documentation and capability:contributing."
+      "link": "https://github.com/taxiway-sh/taxiway/issues/333",
+      "action": "triage-20261228-2: remove needs-triage (priority:p2 already set)."
     },
     {
       "link": "https://github.com/taxiway-sh/taxiway/issues/171",
@@ -53,24 +41,36 @@
       "action": "contributions-20261023-1: approve the COMMENT re-review saying CI waits on #243."
     },
     {
-      "link": "https://github.com/taxiway-sh/taxiway/issues",
-      "action": "dependency-watch-20261221-1 (create-issue): bump the Gas City default from 1.5.0 to 1.5.3 (security hotfix); supersedes dependency-watch-20261214-1."
-    },
-    {
       "link": "https://github.com/taxiway-sh/taxiway/issues/178",
       "action": "dependency-watch-20261102-1 (comment-issue): status comment: gascity#5985 merged on main 2026-10-31, in no release through 1.5.3."
     },
     {
-      "link": "https://github.com/taxiway-sh/taxiway/actions/runs/40150988198",
-      "action": "model-catalog-20261025-1 (create-issue): the updater reports models already in the catalog as skipped, waiting on a LiteLLM release."
+      "link": "https://github.com/taxiway-sh/taxiway/actions/runs/52215060352",
+      "action": "model-catalog-20261025-1 (create-issue): the report lists claude-haiku-5-5, gpt-6-luna and gpt-6-sol, already in the catalog, as skipped."
+    },
+    {
+      "link": "https://github.com/taxiway-sh/taxiway/pull/310",
+      "action": "improvement-20261228-1 (create-issue): taxiway-review checks that a printed command runs as printed, with a regression test; findings in 7 PRs."
+    },
+    {
+      "link": "https://github.com/taxiway-sh/taxiway/pull/381",
+      "action": "improvement-20261228-2 (create-issue): taxiway-review checks that product messages and PR text claim only what was checked; findings in 15 PRs."
+    },
+    {
+      "link": "https://github.com/taxiway-sh/taxiway/actions/workflows/e2e.yml",
+      "action": "improvement-20261207-1 (create-issue, then draft PR): ci-watch checks each nightly not yet reported, whatever its date; supersedes improvement-20261123-1."
+    },
+    {
+      "link": "https://github.com/taxiway-sh/agents/commit/7e278e0",
+      "action": "improvement-20261207-2 (create-issue): replace the retired GitHub MCP tools with gh api REST in taxiway-triage, taxiway-intake and cloud-environment.md."
     },
     {
       "link": "https://github.com/taxiway-sh/agents/commit/0095b1d",
-      "action": "improvement-20261102-1 (create-issue, then draft PR): run the contributions agent twice per weekday; 161 of its 166 runs found nothing new."
+      "action": "improvement-20261102-1 (create-issue, then draft PR): run contributions twice per weekday, not four times; 181 of 186 runs found nothing new."
     },
     {
       "link": "https://github.com/taxiway-sh/taxiway/pull/297",
-      "action": "improvement-20261026-1 (create-issue): state the Markdown wrap width and flag overlong prose lines."
+      "action": "improvement-20261026-1 (create-issue): state the Markdown wrap width and flag overlong prose lines (wrap nits in 9 PRs)."
     },
     {
       "link": "https://github.com/taxiway-sh/taxiway/pull/265",
@@ -85,5 +85,5 @@
       "action": "Machine offline: no status/machine.json yet; 0 pending queue items. Follow Machine setup."
     }
   ],
-  "promptVersion": "4e2c85daba8f1a87f1d3082e8d8460b14b3afeb2"
+  "promptVersion": "4887ece4259fce22d0799ff6f75400241ce063f0"
 }
