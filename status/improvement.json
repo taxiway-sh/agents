@@ -1,12 +1,20 @@
 {
   "id": "improvement",
-  "date": "2026-12-21T03:47:10Z",
+  "date": "2026-12-28T03:50:55Z",
   "result": "ok",
-  "summary": "Week 2026-12-14..21: eighth week with no PRs merged and no maintainer answers; still no push since 2026-10-26, so the nightlies may be disabled about 2026-12-25; eight proposals wait.",
+  "summary": "Week 2026-12-21..28: 50 PRs merged, review median 2 rounds, CI on main green; three new proposals from review findings and lost macOS runners; the inactivity proposal is withdrawn as activity resumed.",
   "waiting": [
     {
-      "link": "https://github.com/taxiway-sh/taxiway/actions/workflows/e2e.yml",
-      "action": "improvement-20261214-1 (create-issue): track the 60-day inactivity limit that disables scheduled workflows; last push 2026-10-26, limit about 2026-12-25."
+      "link": "https://github.com/taxiway-sh/taxiway/pull/310",
+      "action": "improvement-20261228-1 (create-issue): taxiway-review checks that a printed command runs as printed, with a regression test; findings in 7 PRs."
+    },
+    {
+      "link": "https://github.com/taxiway-sh/taxiway/pull/381",
+      "action": "improvement-20261228-2 (create-issue): taxiway-review checks that product messages and PR text claim only what was checked; findings in 15 PRs."
+    },
+    {
+      "link": "https://github.com/taxiway-sh/taxiway/actions/workflows/install.yml",
+      "action": "improvement-20261228-3 (create-issue): track the lost macOS runners in install.yml; 12 ci-watch records since 2026-10-22 and no issue."
     },
     {
       "link": "https://github.com/taxiway-sh/taxiway/actions/workflows/e2e.yml",
@@ -18,26 +26,26 @@
     },
     {
       "link": "https://github.com/taxiway-sh/taxiway/actions/runs/42942611277",
-      "action": "improvement-20261116-1 (create-issue): propose an issue for e2e.yml to collect sanitized lab container logs on failure, as install.yml does; a codex E2E failure on 2026-11-11 could not be diagnosed."
+      "action": "improvement-20261116-1 (create-issue): propose an issue for e2e.yml to collect sanitized lab container logs on failure, as install.yml does."
     },
     {
       "link": "https://github.com/taxiway-sh/agents/commit/0095b1d",
-      "action": "improvement-20261102-1 (create-issue, then change-agent-system draft PR): run contributions twice per weekday, not four times; 161 of 166 runs since 2026-10-21 found nothing new."
+      "action": "improvement-20261102-1 (create-issue, then change-agent-system draft PR): run contributions twice per weekday, not four times; 181 of 186 runs found nothing new."
     },
     {
       "link": "https://github.com/taxiway-sh/taxiway/pull/297",
-      "action": "improvement-20261026-1 (create-issue): propose an issue to state the Markdown wrap width and have check-agent-docs flag overlong prose lines (wrap nits in 9 PRs)."
+      "action": "improvement-20261026-1 (create-issue): state the Markdown wrap width and have check-agent-docs flag overlong prose lines (wrap nits in 9 PRs)."
     },
     {
       "link": "https://github.com/taxiway-sh/taxiway/pull/265",
-      "action": "improvement-20261026-2 (create-issue): propose an issue for a taxiway-review checklist rule that a claim about a command is checked against every CLI path reaching that phase (#265 took 8 rounds)."
+      "action": "improvement-20261026-2 (create-issue): taxiway-review checks a claim about a command against every CLI path reaching that phase; #316 covers part."
     },
     {
       "link": "https://github.com/taxiway-sh/taxiway/pull/96",
-      "action": "improvement-20261026-3 (create-issue): propose an issue to add two run-contract rules flagged by heartbeats: GitHub reads use gh api REST, and an in-session OK names the proposal id and action."
+      "action": "improvement-20261026-3 (create-issue): two run-contract rules: GitHub reads use gh api REST, and an in-session OK names the proposal id and action."
     }
   ],
-  "promptVersion": "b84fc74ceb53afbd14cb67bcaec7e22a37892757",
+  "promptVersion": "4887ece4259fce22d0799ff6f75400241ce063f0",
   "frictions": [
     {
       "kind": "ambiguous-rule",
@@ -47,6 +55,10 @@
       "kind": "check-not-run",
       "summary": "Machine queue waits were not read: the state repository has no queue/ directory yet.",
       "link": "https://github.com/taxiway-sh/taxiway/issues/197"
+    },
+    {
+      "kind": "check-not-run",
+      "summary": "Review rounds were unknown for 7 of the week's 50 merged PRs, which carry no Independent review line."
     }
   ]
 }
