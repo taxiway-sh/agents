@@ -1,18 +1,20 @@
 {
   "id": "dependency-watch",
-  "date": "2026-12-21T03:41:09Z",
+  "date": "2026-12-28T03:41:35Z",
   "result": "ok",
-  "summary": "Gas City 1.5.3 (hotfix on 1.5.2 fixing five govulncheck findings, same Dolt 2.6.0 and Beads 1.3.2 pins) is now the proposed bump, superseding the 1.5.2 proposal; it still lacks gascity#5985 (#178). LiteLLM 1.114.2: no security fixes.",
+  "summary": "Gas City 1.5.3 bump is now covered by draft PR #339, so dependency-watch-20261221-1 is withdrawn; #258 closed. gascity#5985 (#178) still in no release. LiteLLM 1.115.1: no security fixes. The #178 status comment still awaits an answer.",
   "waiting": [
-    {
-      "link": "https://github.com/taxiway-sh/taxiway/issues",
-      "action": "dependency-watch-20261221-1: approve or decline the issue bumping the Gas City default from 1.5.0 to 1.5.3 (create-issue); supersedes dependency-watch-20261214-1."
-    },
     {
       "link": "https://github.com/taxiway-sh/taxiway/issues/178",
       "action": "dependency-watch-20261102-1: approve or decline the #178 status comment: gascity#5985 merged on main 2026-10-31, in no release through 1.5.3 (comment-issue)."
     }
   ],
-  "promptVersion": "b84fc74ceb53afbd14cb67bcaec7e22a37892757",
-  "approvals": []
+  "promptVersion": "4887ece4259fce22d0799ff6f75400241ce063f0",
+  "approvals": [],
+  "frictions": [
+    {
+      "kind": "workaround",
+      "summary": "The fresh taxiway clone was shallow, so the previous run's promptVersion was missing; a bounded fetch (depth 400) was needed to diff the agent's rules since that run."
+    }
+  ]
 }
