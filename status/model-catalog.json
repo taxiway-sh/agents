@@ -1,17 +1,25 @@
 {
   "id": "model-catalog",
-  "date": "2026-12-27T03:50:48Z",
+  "date": "2026-12-28T03:51:47Z",
   "result": "partial",
-  "summary": "Latest updater run (started 2026-12-27 02:47 UTC) failed on the ChatGPT GPT-5.5 notice, sixty-second day in a row. No review PR; #303 still draft.",
+  "summary": "Parser fixed upstream (#325, #365). Draft #390 retires Sonnet 4.5 and deprecates Opus 4.5 as the sources say; 6 checks pass. Run fails on an unread GPT-5.6 Sol/Terra notice. Sonnet 4.5's new replacement claude-sonnet-5-6 is not in the catalog.",
   "waiting": [
     {
-      "link": "https://github.com/taxiway-sh/taxiway/actions/runs/52046416367",
-      "action": "create-issue (model-catalog-20261027-1): GPT-5.5 guidance match includes a page layout tag; the updater fails on every run until fixed."
+      "link": "https://github.com/taxiway-sh/taxiway/pull/390",
+      "action": "Maintainer choice: #390 sets replacement claude-sonnet-5-6, absent from the catalog, so the retired-model error names a model the gateway refuses. Then mark-pr-ready."
     },
     {
-      "link": "https://github.com/taxiway-sh/taxiway/actions/runs/40150988198",
-      "action": "create-issue (model-catalog-20261025-1): the updater reports models already in the catalog as 'Skipped … waiting on a LiteLLM release'."
+      "link": "https://github.com/taxiway-sh/taxiway/actions/runs/52215060352",
+      "action": "create-issue (model-catalog-20261228-1): record the GPT-5.6 Sol/Terra notice (key 18813aef3d51) in the catalog and read-notices.txt; it holds back every Codex candidate."
+    },
+    {
+      "link": "https://github.com/taxiway-sh/taxiway/pull/390",
+      "action": "create-issue (model-catalog-20261228-2): the updater writes a replacement that is not in the catalog (claude-sonnet-5-6)."
+    },
+    {
+      "link": "https://github.com/taxiway-sh/taxiway/pull/390",
+      "action": "create-issue (model-catalog-20261025-1): the report still lists claude-haiku-5-5, gpt-6-luna and gpt-6-sol, already in the catalog, as skipped."
     }
   ],
-  "promptVersion": "024c1fddef7a184e8542e5bbca35d953888d1106"
+  "promptVersion": "4887ece4259fce22d0799ff6f75400241ce063f0"
 }
