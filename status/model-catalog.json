@@ -1,12 +1,12 @@
 {
   "id": "model-catalog",
-  "date": "2026-12-28T03:51:47Z",
+  "date": "2026-12-29T03:50:58Z",
   "result": "partial",
-  "summary": "Parser fixed upstream (#325, #365). Draft #390 retires Sonnet 4.5 and deprecates Opus 4.5 as the sources say; 6 checks pass. Run fails on an unread GPT-5.6 Sol/Terra notice. Sonnet 4.5's new replacement claude-sonnet-5-6 is not in the catalog.",
+  "summary": "#391 keeps a replacement only when the catalog has it, settling #390's Sonnet 4.5 question; #390 awaits the next updater run to refresh. No run since 2026-12-28 at check time; the GPT-5.6 Sol/Terra notice is still unread.",
   "waiting": [
     {
       "link": "https://github.com/taxiway-sh/taxiway/pull/390",
-      "action": "Maintainer choice: #390 sets replacement claude-sonnet-5-6, absent from the catalog, so the retired-model error names a model the gateway refuses. Then mark-pr-ready."
+      "action": "Next updater run refreshes #390 with #391 (Sonnet 4.5 keeps claude-sonnet-5-5); then review and propose mark-pr-ready."
     },
     {
       "link": "https://github.com/taxiway-sh/taxiway/actions/runs/52215060352",
@@ -14,12 +14,8 @@
     },
     {
       "link": "https://github.com/taxiway-sh/taxiway/pull/390",
-      "action": "create-issue (model-catalog-20261228-2): the updater writes a replacement that is not in the catalog (claude-sonnet-5-6)."
-    },
-    {
-      "link": "https://github.com/taxiway-sh/taxiway/pull/390",
       "action": "create-issue (model-catalog-20261025-1): the report still lists claude-haiku-5-5, gpt-6-luna and gpt-6-sol, already in the catalog, as skipped."
     }
   ],
-  "promptVersion": "4887ece4259fce22d0799ff6f75400241ce063f0"
+  "promptVersion": "b3365ebbd908ad18213cf86cb8cadad66490816d"
 }
