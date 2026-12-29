@@ -1,16 +1,16 @@
 {
   "id": "watchdog",
-  "date": "2026-12-28T04:47:10Z",
+  "date": "2026-12-29T04:46:49Z",
   "result": "ok",
-  "summary": "All seven cloud agents on time; triage heartbeat date is 13 min after its commit. 12-28 nightlies: e2e and install green; model catalog red on an unread GPT-5.6 notice, draft #390 waits on you. 19 waiting items plus machine.",
+  "summary": "All seven cloud agents on time; triage dates its heartbeat after its commit again. 12-29: e2e green, install running; no scheduled model catalog run in 25 h. #391 settled #390's replacement; the GPT-5.6 notice still needs you. 20 items.",
   "waiting": [
     {
       "link": "https://github.com/taxiway-sh/taxiway/pull/390",
-      "action": "model-catalog-20261228-1 with ci-watch (create-issue, answer together): record the GPT-5.6 Sol/Terra notice (key 18813aef3d51) in read-notices.txt; catalog stays red until then."
+      "action": "model-catalog-20261228-1 with ci-watch (create-issue): record the GPT-5.6 Sol/Terra notice (18813aef3d51); #391 settled the Sonnet 4.5 question; review #390 once refreshed."
     },
     {
-      "link": "https://github.com/taxiway-sh/taxiway/pull/390",
-      "action": "#390 choice with model-catalog-20261228-2 (create-issue): #390 names replacement claude-sonnet-5-6, absent from the catalog; decide, then mark-pr-ready."
+      "link": "https://github.com/taxiway-sh/taxiway/actions/workflows/model-catalog-update.yml",
+      "action": "Late nightly: no scheduled model catalog run has started since 2026-12-28 03:12 UTC (over 25 h); check the schedule if none starts today."
     },
     {
       "link": "https://github.com/taxiway-sh/taxiway/actions/runs/42942611277",
@@ -85,5 +85,5 @@
       "action": "Machine offline: no status/machine.json yet; 0 pending queue items. Follow Machine setup."
     }
   ],
-  "promptVersion": "4887ece4259fce22d0799ff6f75400241ce063f0"
+  "promptVersion": "b3365ebbd908ad18213cf86cb8cadad66490816d"
 }
