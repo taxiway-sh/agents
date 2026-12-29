@@ -1,8 +1,8 @@
 {
   "id": "ci-watch",
-  "date": "2026-12-29T04:05:40Z",
-  "result": "partial",
-  "summary": "No 12-29 scheduled run started at 04:05 UTC; rechecked at 07:05. 12-28 on 4887ece: e2e and install green, model catalog stopped on the GPT-5.6 Sol and Terra notice for review in #390.",
+  "date": "2026-12-29T07:05:50Z",
+  "result": "ok",
+  "summary": "On b3365eb, runs started 04:13-04:52 UTC: e2e and install green; model catalog updated #390 and stopped again on the GPT-5.6 Sol and Terra notice, which waits for review.",
   "waiting": [
     {
       "link": "https://github.com/taxiway-sh/taxiway/pull/390",
@@ -19,13 +19,6 @@
     {
       "link": "https://github.com/taxiway-sh/taxiway/actions/runs/51495811726",
       "action": "ci-watch-20261224-1 (create-issue): open an issue: on Intel macOS (Homebrew Tier 3) install jobs build docker-compose from source and fail on Go fetch timeouts (12-17, 12-24)."
-    }
-  ],
-  "frictions": [
-    {
-      "kind": "check-not-run",
-      "summary": "Scheduled workflows for 12-29 had not started by 04:05 UTC; no run of any event created on 12-29.",
-      "link": "https://github.com/taxiway-sh/taxiway/actions"
     }
   ],
   "promptVersion": "b3365ebbd908ad18213cf86cb8cadad66490816d"
