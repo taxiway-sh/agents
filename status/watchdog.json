@@ -1,16 +1,16 @@
 {
   "id": "watchdog",
-  "date": "2026-12-29T04:46:49Z",
+  "date": "2026-12-30T04:46:53Z",
   "result": "ok",
-  "summary": "All seven cloud agents on time; triage dates its heartbeat after its commit again. 12-29: e2e green, install running; no scheduled model catalog run in 25 h. #391 settled #390's replacement; the GPT-5.6 notice still needs you. 20 items.",
+  "summary": "All seven cloud agents on time; triage again dates its heartbeat after its commit. 26 PRs merged. 12-30: e2e green; install red on a 24th macOS Lima stall; catalog red on the unread GPT-5.6 notice, #390 can be marked ready. 20 items.",
   "waiting": [
     {
-      "link": "https://github.com/taxiway-sh/taxiway/pull/390",
-      "action": "model-catalog-20261228-1 with ci-watch (create-issue): record the GPT-5.6 Sol/Terra notice (18813aef3d51); #391 settled the Sonnet 4.5 question; review #390 once refreshed."
+      "link": "https://github.com/taxiway-sh/taxiway/actions/runs/52673038055",
+      "action": "model-catalog-20261228-1 with ci-watch (create-issue): record the GPT-5.6 Sol/Terra notice (18813aef3d51) in read-notices.txt; every catalog run stays red until then."
     },
     {
-      "link": "https://github.com/taxiway-sh/taxiway/actions/workflows/model-catalog-update.yml",
-      "action": "Late nightly: no scheduled model catalog run has started since 2026-12-28 03:12 UTC (over 25 h); check the schedule if none starts today."
+      "link": "https://github.com/taxiway-sh/taxiway/pull/390",
+      "action": "model-catalog-20261230-1 (mark-pr-ready): #390 at 42694f7 retires Sonnet 4.5 (keeps claude-sonnet-5-5), deprecates Opus 4.5; follows the sources, 6 checks pass."
     },
     {
       "link": "https://github.com/taxiway-sh/taxiway/actions/runs/42942611277",
@@ -18,7 +18,7 @@
     },
     {
       "link": "https://github.com/taxiway-sh/taxiway/issues/99",
-      "action": "ci-watch-20261227-1 (comment-issue) with improvement-20261228-3 (create-issue): Lima stalls for #99 (23 macOS, Linux, WSL2); track the 7+ lost macOS runners; answer together."
+      "action": "ci-watch-20261230-1 (comment-issue) with improvement-20261228-3 (create-issue): Lima stalls for #99 (24 macOS to 12-30, Linux, WSL2); track the 7 lost macOS runners."
     },
     {
       "link": "https://github.com/taxiway-sh/taxiway/actions/runs/51495811726",
@@ -85,5 +85,5 @@
       "action": "Machine offline: no status/machine.json yet; 0 pending queue items. Follow Machine setup."
     }
   ],
-  "promptVersion": "b3365ebbd908ad18213cf86cb8cadad66490816d"
+  "promptVersion": "bd61a453e1e63e5ba46cd78b7b54501bb9879fc5"
 }
