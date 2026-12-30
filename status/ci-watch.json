@@ -1,8 +1,8 @@
 {
   "id": "ci-watch",
-  "date": "2026-12-29T07:05:50Z",
+  "date": "2026-12-30T04:05:38Z",
   "result": "ok",
-  "summary": "On b3365eb, runs started 04:13-04:52 UTC: e2e and install green; model catalog updated #390 and stopped again on the GPT-5.6 Sol and Terra notice, which waits for review.",
+  "summary": "e2e green; install red on a 24th macOS Lima boot stall; model catalog updated #390 and stopped again on the GPT-5.6 Sol and Terra notice, which waits for review.",
   "waiting": [
     {
       "link": "https://github.com/taxiway-sh/taxiway/pull/390",
@@ -14,12 +14,12 @@
     },
     {
       "link": "https://github.com/taxiway-sh/taxiway/issues/99",
-      "action": "ci-watch-20261227-1 (comment-issue): add to #99 Lima boot stalls: 23 macOS (to 12-27), Linux 12-14, WSL2 12-20; 7 lost runners; link #272, #352, #354; supersedes -20261226-2."
+      "action": "ci-watch-20261230-1 (comment-issue): add to #99 Lima boot stalls: 24 macOS (to 12-30), Linux 12-14, WSL2 12-20; 7 lost runners; link #272, #352, #354; supersedes -20261227-1."
     },
     {
       "link": "https://github.com/taxiway-sh/taxiway/actions/runs/51495811726",
       "action": "ci-watch-20261224-1 (create-issue): open an issue: on Intel macOS (Homebrew Tier 3) install jobs build docker-compose from source and fail on Go fetch timeouts (12-17, 12-24)."
     }
   ],
-  "promptVersion": "b3365ebbd908ad18213cf86cb8cadad66490816d"
+  "promptVersion": "bd61a453e1e63e5ba46cd78b7b54501bb9879fc5"
 }
