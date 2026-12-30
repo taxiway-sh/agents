@@ -1,8 +1,8 @@
 {
   "id": "triage",
-  "date": "2026-12-29T04:20:00Z",
+  "date": "2026-12-30T04:25:00Z",
   "result": "ok",
-  "summary": "4 PRs merged (#391-#394); #211 and #292 stay open with criteria left. 6 new labelled drafts (#395-#400); #386-#389 now labelled. triage-20261228-1 and -2 still await the maintainer. Top: #137, #288, #166, #277, #276.",
+  "summary": "26 PRs merged (#395-#420); 8 issues closed. 14 open issues they reference stay open, each with criteria named as left (#151 only lacks release notes). triage-20261228-1 and -2 still await the maintainer. Top: #137, #288, #166, #277, #276.",
   "waiting": [
     {
       "link": "https://github.com/taxiway-sh/taxiway/issues/334",
@@ -13,7 +13,7 @@
       "action": "triage-20261228-2: remove needs-triage (priority:p2 already set)"
     }
   ],
-  "promptVersion": "b3365ebbd908ad18213cf86cb8cadad66490816d",
+  "promptVersion": "bd61a453e1e63e5ba46cd78b7b54501bb9879fc5",
   "approvals": [],
   "frictions": [
     {
