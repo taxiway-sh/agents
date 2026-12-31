@@ -1,15 +1,15 @@
 {
   "id": "model-catalog",
-  "date": "2026-12-30T03:50:59Z",
+  "date": "2026-12-31T03:50:55Z",
   "result": "partial",
-  "summary": "#390 refreshed (42694f7): Sonnet 4.5 retired keeping claude-sonnet-5-5, Opus 4.5 deprecated; matches sources, no default affected, 6 checks pass. Runs fail only on the unread GPT-5.6 Sol/Terra notice. A 2026-12-30 run was in progress at check time.",
+  "summary": "#390 refreshed (36f59c5), same catalog change; 6 checks pass. Runs fail only on the unread GPT-5.6 Sol/Terra notice. LiteLLM v1.116.0 now carries Sonnet 5.6 and Opus 5.6 metadata; #303 still targets 1.106.3. A run was in progress at check time.",
   "waiting": [
     {
       "link": "https://github.com/taxiway-sh/taxiway/pull/390",
-      "action": "mark-pr-ready (model-catalog-20261230-1): #390 at 42694f7 follows the sources and the review rules; all 6 checks pass."
+      "action": "mark-pr-ready (model-catalog-20261230-1): #390 follows the sources and the review rules; all 6 checks pass."
     },
     {
-      "link": "https://github.com/taxiway-sh/taxiway/actions/runs/52452046423",
+      "link": "https://github.com/taxiway-sh/taxiway/actions/runs/52673038055",
       "action": "create-issue (model-catalog-20261228-1): record the GPT-5.6 Sol/Terra notice (key 18813aef3d51) in the catalog and read-notices.txt; it holds back every Codex candidate."
     },
     {
@@ -17,5 +17,5 @@
       "action": "create-issue (model-catalog-20261025-1): the report still lists claude-haiku-5-5, gpt-6-luna and gpt-6-sol, already in the catalog, as skipped."
     }
   ],
-  "promptVersion": "d97b6c35ce7d4046e3a0debd210d47ea7c5dddcd"
+  "promptVersion": "bd61a453e1e63e5ba46cd78b7b54501bb9879fc5"
 }
