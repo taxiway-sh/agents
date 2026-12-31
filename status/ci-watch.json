@@ -1,12 +1,16 @@
 {
   "id": "ci-watch",
-  "date": "2026-12-30T04:05:38Z",
-  "result": "ok",
-  "summary": "e2e green; install red on a 24th macOS Lima boot stall; model catalog updated #390 and stopped again on the GPT-5.6 Sol and Terra notice, which waits for review.",
+  "date": "2026-12-31T04:05:56Z",
+  "result": "partial",
+  "summary": "e2e red: codex phase-by-phase bootstrap hung silently 20 min (as claude-code on 12-09); install red on Lima boot stalls on macOS (25th) and Linux (2nd); model catalog still running at 04:05, rechecked 07:05.",
   "waiting": [
     {
       "link": "https://github.com/taxiway-sh/taxiway/pull/390",
       "action": "Maintainer: review #390 and record the GPT-5.6 Sol and Terra retirement notice (key 18813aef3d51) in read-notices.txt; the catalog job stays red until then."
+    },
+    {
+      "link": "https://github.com/taxiway-sh/taxiway/actions/runs/52888974067",
+      "action": "ci-watch-20261231-1 (create-issue): open an issue: phase-by-phase E2E `taxiway bootstrap` hangs with no output until the 20 min test timeout (claude-code 12-09, codex 12-31)."
     },
     {
       "link": "https://github.com/taxiway-sh/taxiway/actions/runs/42942611277",
@@ -14,7 +18,7 @@
     },
     {
       "link": "https://github.com/taxiway-sh/taxiway/issues/99",
-      "action": "ci-watch-20261230-1 (comment-issue): add to #99 Lima boot stalls: 24 macOS (to 12-30), Linux 12-14, WSL2 12-20; 7 lost runners; link #272, #352, #354; supersedes -20261227-1."
+      "action": "ci-watch-20261231-2 (comment-issue): add to #99 Lima boot stalls: 25 macOS (to 12-31), Linux 12-14 and 12-31, WSL2 12-20; 7 lost runners; link #272, #352, #354; supersedes -20261230-1."
     },
     {
       "link": "https://github.com/taxiway-sh/taxiway/actions/runs/51495811726",
