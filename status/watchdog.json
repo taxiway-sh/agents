@@ -1,11 +1,11 @@
 {
   "id": "watchdog",
-  "date": "2026-12-30T04:46:53Z",
+  "date": "2026-12-31T04:46:44Z",
   "result": "ok",
-  "summary": "All seven cloud agents on time; triage again dates its heartbeat after its commit. 26 PRs merged. 12-30: e2e green; install red on a 24th macOS Lima stall; catalog red on the unread GPT-5.6 notice, #390 can be marked ready. 20 items.",
+  "summary": "All seven cloud agents on time; no taxiway merges since 12-30. 12-31 nightlies all red: e2e codex bootstrap hung 20 min (new ci-watch proposal); install Lima stalls on macOS (25th) and Linux; catalog on the unread GPT-5.6 notice. 20 items.",
   "waiting": [
     {
-      "link": "https://github.com/taxiway-sh/taxiway/actions/runs/52673038055",
+      "link": "https://github.com/taxiway-sh/taxiway/actions/runs/52896664738",
       "action": "model-catalog-20261228-1 with ci-watch (create-issue): record the GPT-5.6 Sol/Terra notice (18813aef3d51) in read-notices.txt; every catalog run stays red until then."
     },
     {
@@ -18,7 +18,7 @@
     },
     {
       "link": "https://github.com/taxiway-sh/taxiway/issues/99",
-      "action": "ci-watch-20261230-1 (comment-issue) with improvement-20261228-3 (create-issue): Lima stalls for #99 (24 macOS to 12-30, Linux, WSL2); track the 7 lost macOS runners."
+      "action": "ci-watch-20261231-2 (comment-issue) with improvement-20261228-3 (create-issue): Lima stalls for #99 (25 macOS to 12-31, Linux 12-14 and 12-31, WSL2); track the 7 lost runners."
     },
     {
       "link": "https://github.com/taxiway-sh/taxiway/actions/runs/51495811726",
@@ -26,11 +26,11 @@
     },
     {
       "link": "https://github.com/taxiway-sh/taxiway/issues/334",
-      "action": "triage-20261228-1: add priority:p2, remove needs-triage."
+      "action": "triage-20261228-1 and -2: on #334 add priority:p2 and remove needs-triage; on #333 remove needs-triage (priority:p2 already set)."
     },
     {
-      "link": "https://github.com/taxiway-sh/taxiway/issues/333",
-      "action": "triage-20261228-2: remove needs-triage (priority:p2 already set)."
+      "link": "https://github.com/taxiway-sh/taxiway/actions/runs/52888974067",
+      "action": "ci-watch-20261231-1 (create-issue): phase-by-phase E2E taxiway bootstrap hangs with no output until the 20 min timeout (claude-code 12-09, codex 12-31)."
     },
     {
       "link": "https://github.com/taxiway-sh/taxiway/issues/171",
