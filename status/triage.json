@@ -1,8 +1,8 @@
 {
   "id": "triage",
-  "date": "2026-12-30T04:25:00Z",
+  "date": "2026-12-31T04:16:00Z",
   "result": "ok",
-  "summary": "26 PRs merged (#395-#420); 8 issues closed. 14 open issues they reference stay open, each with criteria named as left (#151 only lacks release notes). triage-20261228-1 and -2 still await the maintainer. Top: #137, #288, #166, #277, #276.",
+  "summary": "No backlog change since 2026-12-30. triage-20261228-1 and -2 still await the maintainer. Top: #137, #288, #166, #277, #276.",
   "waiting": [
     {
       "link": "https://github.com/taxiway-sh/taxiway/issues/334",
