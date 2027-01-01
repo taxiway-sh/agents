@@ -1,8 +1,8 @@
 {
   "id": "ci-watch",
-  "date": "2026-12-31T07:05:35Z",
-  "result": "ok",
-  "summary": "e2e red: codex phase-by-phase bootstrap hung silently 20 min (as claude-code on 12-09); install red on Lima boot stalls on macOS (25th) and Linux (2nd); model catalog updated #390, still stopped on GPT-5.6.",
+  "date": "2027-01-01T04:05:36Z",
+  "result": "partial",
+  "summary": "e2e green (codex bootstrap hang not repeated); install: 5 of 6 jobs green, macOS/lima still running at 04:05; model catalog still running; both rechecked at 07:05.",
   "waiting": [
     {
       "link": "https://github.com/taxiway-sh/taxiway/pull/390",
