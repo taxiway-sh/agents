@@ -1,11 +1,11 @@
 {
   "id": "watchdog",
-  "date": "2026-12-31T04:46:44Z",
+  "date": "2027-01-01T04:46:28Z",
   "result": "ok",
-  "summary": "All seven cloud agents on time; no taxiway merges since 12-30. 12-31 nightlies all red: e2e codex bootstrap hung 20 min (new ci-watch proposal); install Lima stalls on macOS (25th) and Linux; catalog on the unread GPT-5.6 notice. 20 items.",
+  "summary": "All seven cloud agents on time; no taxiway merges since 12-30. 01-01: e2e green again; install red on macOS/lima only (Verify installation, 55 min); catalog red on the unread GPT-5.6 notice, #390 can be marked ready. 20 items.",
   "waiting": [
     {
-      "link": "https://github.com/taxiway-sh/taxiway/actions/runs/52896664738",
+      "link": "https://github.com/taxiway-sh/taxiway/actions/runs/53085357697",
       "action": "model-catalog-20261228-1 with ci-watch (create-issue): record the GPT-5.6 Sol/Terra notice (18813aef3d51) in read-notices.txt; every catalog run stays red until then."
     },
     {
