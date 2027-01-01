@@ -1,15 +1,15 @@
 {
   "id": "model-catalog",
-  "date": "2026-12-31T03:50:55Z",
+  "date": "2027-01-01T03:51:09Z",
   "result": "partial",
-  "summary": "#390 refreshed (36f59c5), same catalog change; 6 checks pass. Runs fail only on the unread GPT-5.6 Sol/Terra notice. LiteLLM v1.116.0 now carries Sonnet 5.6 and Opus 5.6 metadata; #303 still targets 1.106.3. A run was in progress at check time.",
+  "summary": "#390 refreshed (67f8be3), same catalog change; 6 checks pass. The 2026-12-31 run failed only on the unread GPT-5.6 Sol/Terra notice. No change on main. #303 still draft on 1.106.3.",
   "waiting": [
     {
       "link": "https://github.com/taxiway-sh/taxiway/pull/390",
       "action": "mark-pr-ready (model-catalog-20261230-1): #390 follows the sources and the review rules; all 6 checks pass."
     },
     {
-      "link": "https://github.com/taxiway-sh/taxiway/actions/runs/52673038055",
+      "link": "https://github.com/taxiway-sh/taxiway/actions/runs/52896664738",
       "action": "create-issue (model-catalog-20261228-1): record the GPT-5.6 Sol/Terra notice (key 18813aef3d51) in the catalog and read-notices.txt; it holds back every Codex candidate."
     },
     {
