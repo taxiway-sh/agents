@@ -1,16 +1,16 @@
 {
   "id": "watchdog",
-  "date": "2027-01-01T04:46:28Z",
+  "date": "2027-01-02T04:46:23Z",
   "result": "ok",
-  "summary": "All seven cloud agents on time; no taxiway merges since 12-30. 01-01: e2e green again; install red on macOS/lima only (Verify installation, 55 min); catalog red on the unread GPT-5.6 notice, #390 can be marked ready. 20 items.",
+  "summary": "All seven cloud agents on time; no taxiway merges since 12-30. 01-02: e2e green; install red only on WSL2/docker from a Docker Hub 5xx (registry side); catalog red on the unread GPT-5.6 notice, #390 can be marked ready. 20 items.",
   "waiting": [
     {
-      "link": "https://github.com/taxiway-sh/taxiway/actions/runs/53085357697",
+      "link": "https://github.com/taxiway-sh/taxiway/actions/runs/53243237658",
       "action": "model-catalog-20261228-1 with ci-watch (create-issue): record the GPT-5.6 Sol/Terra notice (18813aef3d51) in read-notices.txt; every catalog run stays red until then."
     },
     {
       "link": "https://github.com/taxiway-sh/taxiway/pull/390",
-      "action": "model-catalog-20261230-1 (mark-pr-ready): #390 at 42694f7 retires Sonnet 4.5 (keeps claude-sonnet-5-5), deprecates Opus 4.5; follows the sources, 6 checks pass."
+      "action": "model-catalog-20261230-1 (mark-pr-ready): #390 at 67f8be3 retires Sonnet 4.5 (keeps claude-sonnet-5-5), deprecates Opus 4.5; follows the sources, 6 checks pass."
     },
     {
       "link": "https://github.com/taxiway-sh/taxiway/actions/runs/42942611277",
@@ -18,7 +18,7 @@
     },
     {
       "link": "https://github.com/taxiway-sh/taxiway/issues/99",
-      "action": "ci-watch-20261231-2 (comment-issue) with improvement-20261228-3 (create-issue): Lima stalls for #99 (25 macOS to 12-31, Linux 12-14 and 12-31, WSL2); track the 7 lost runners."
+      "action": "ci-watch-20270101-1 (comment-issue) with improvement-20261228-3 (create-issue): Lima stalls for #99 (26 macOS to 01-01, Linux 12-14 and 12-31, WSL2); track the 7 lost runners."
     },
     {
       "link": "https://github.com/taxiway-sh/taxiway/actions/runs/51495811726",
