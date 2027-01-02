@@ -1,8 +1,8 @@
 {
   "id": "ci-watch",
-  "date": "2027-01-01T07:05:35Z",
+  "date": "2027-01-02T04:05:42Z",
   "result": "ok",
-  "summary": "e2e green (codex bootstrap hang not repeated); install red only on a 26th macOS Lima boot stall; model catalog updated #390, still stopped on the GPT-5.6 Sol and Terra notice.",
+  "summary": "e2e green; install red only on Windows WSL2/docker, where Docker Hub answered a 5xx for ubuntu:24.04 (registry side; Lima jobs all green); model catalog updated #390, still stopped on GPT-5.6.",
   "waiting": [
     {
       "link": "https://github.com/taxiway-sh/taxiway/pull/390",
